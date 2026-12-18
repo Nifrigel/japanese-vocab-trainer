@@ -1,0 +1,28 @@
+{
+  "name": "japanese-vocab-trainer",
+  "version": "1.0.0",
+  "description": "Личный браузерный тренажёр японской лексики (JLPT N5/N4) с интервальными повторениями FSRS",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "build:words": "python3 scripts/build_words.py"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "idb-keyval": "^6.3.0",
+    "ts-fsrs": "^5.4.2",
+    "wanakana": "^5.3.1"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.9",
+    "happy-dom": "^21.0.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
