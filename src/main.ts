@@ -1,12 +1,12 @@
 import './style.css';
 import { bind as bindKana, toHiragana } from 'wanakana';
-import type { Grade } from 'ts-fsrs';
+import type { Card, Grade } from 'ts-fsrs';
 import { h } from './dom';
-import { isCorrectReading } from './answer';
+import { checkReading } from './answer';
 import { clearAll, exportJson, loadData, parseImport, saveAll, saveCustomWords, saveLog, saveProgress, saveSettings, type AppData } from './store';
 import {
   applyRating, buildReadingQueue, dayKey, formatInterval, inEnabledLists, isMine, makeScheduler,
-  newIntroducedToday, previewIntervals, Rating, State, type QueueItem,
+  newIntroducedToday, Rating, State, type QueueItem,
 } from './srs';
 import type { ListKey, Word } from './types';
 import { BUILTIN_WORDS, makeCustomWord, parsePastedList, type ParsedLine } from './words';
@@ -28,6 +28,7 @@ function setKeyHandler(fn: ((e: KeyboardEvent) => void) | null) {
 document.addEventListener('keydown', (e) => keyHandler?.(e));
 
 function navigate(v: View) {
+  if (v !== 'train') { session = null; last = null; }
   currentView = v;
   setKeyHandler(null);
   render();
@@ -125,114 +126,185 @@ function enabledListsLabel(): string {
 interface Session {
   queue: QueueItem[];
   done: number;
+  /** Слова, по которым уже был первый ответ в этой тренировке. */
+  seen: Set<string>;
+  /** Верно с первого раза. */
   correct: number;
-  total: number;
 }
 let session: Session | null = null;
 
+/** Последний ответ: оценка уже применена, но её можно поменять. */
+interface LastAnswer {
+  word: Word;
+  answer: string;
+  /** Как ответ был проверен изначально. */
+  typedCorrect: boolean;
+  rating: Grade;
+  before: Card | undefined;
+  at: Date;
+  logIndex: number;
+  /** Элемент, который вернул слово в очередь этой тренировки (если вернул). */
+  requeued: QueueItem | null;
+  firstInSession: boolean;
+}
+let last: LastAnswer | null = null;
+
+const REQUEUE_WITHIN_MS = 20 * 60_000;
+const GRADE_LABEL: Record<Grade, string> = {
+  [Rating.Again]: 'Снова',
+  [Rating.Hard]: 'Трудно',
+  [Rating.Good]: 'Хорошо',
+  [Rating.Easy]: 'Легко',
+} as Record<Grade, string>;
+
+/** Ставит оценку слову, пишет журнал и при необходимости возвращает слово в очередь. */
+function gradeWord(s: Session, w: Word, rating: Grade, answer: string, typedCorrect: boolean) {
+  const at = new Date();
+  const before = data.progress[w.id]?.cards.reading;
+  const card = applyRating(data, scheduler, w.id, 'reading', rating, at);
+  data.log.push({ wordId: w.id, skill: 'reading', rating, correct: rating !== Rating.Again, answer, mode: 'typed', at: at.toISOString() });
+  const firstInSession = !s.seen.has(w.id);
+  if (firstInSession) {
+    s.seen.add(w.id);
+    if (rating !== Rating.Again) s.correct++;
+  }
+  s.done++;
+  let requeued: QueueItem | null = null;
+  // Если FSRS просит показать слово снова в ближайшие минуты — оставляем его в этой тренировке.
+  if (card.due.getTime() - at.getTime() < REQUEUE_WITHIN_MS) {
+    requeued = { word: w, isNew: false };
+    s.queue.splice(Math.min(s.queue.length, 4), 0, requeued);
+  }
+  last = { word: w, answer, typedCorrect, rating, before, at, logIndex: data.log.length - 1, requeued, firstInSession };
+  void saveProgress(data.progress);
+  void saveLog(data.log);
+}
+
+/** Меняет оценку последнего ответа: откатывает карточку и пересчитывает с новой оценкой. */
+function regradeLast(s: Session, rating: Grade) {
+  const l = last;
+  if (!l || l.rating === rating) return;
+  const p = data.progress[l.word.id];
+  if (l.before) p.cards.reading = l.before;
+  else delete p.cards.reading;
+  const card = applyRating(data, scheduler, l.word.id, 'reading', rating, l.at);
+  const entry = data.log[l.logIndex];
+  entry.rating = rating;
+  entry.correct = rating !== Rating.Again;
+  if (l.firstInSession) s.correct += Number(rating !== Rating.Again) - Number(l.rating !== Rating.Again);
+  const wantRequeue = card.due.getTime() - l.at.getTime() < REQUEUE_WITHIN_MS;
+  if (l.requeued && !wantRequeue) {
+    const i = s.queue.indexOf(l.requeued);
+    // Слово, которое уже на экране, не убираем: на него просто ответят ещё раз.
+    if (i > 0) s.queue.splice(i, 1);
+    l.requeued = null;
+  } else if (!l.requeued && wantRequeue) {
+    l.requeued = { word: l.word, isNew: false };
+    s.queue.splice(Math.min(s.queue.length, 4), 0, l.requeued);
+  }
+  l.rating = rating;
+  void saveProgress(data.progress);
+  void saveLog(data.log);
+}
+
 function trainView(): Node {
-  if (!session || session.queue.length === 0) {
+  if (!session) {
     const queue = buildReadingQueue(data, allWords());
-    if (session && session.done > 0) {
-      const s = session;
-      session = null;
-      return h('section', { class: 'train done' },
-        h('h2', null, 'Тренировка закончена'),
-        h('p', null, `Ответов: ${s.done}, верно с первого раза: ${s.correct} из ${s.total}.`),
-        h('button', { class: 'primary', onclick: () => navigate('home') }, 'На главную'),
-        queue.length ? h('button', { onclick: () => { session = null; navigate('train'); } }, `Ещё ${queue.length}`) : null,
-      );
-    }
     if (!queue.length) {
       return h('section', { class: 'train done' }, h('h2', null, 'Сейчас нечего повторять'),
         h('p', null, 'Все слова к повторению пройдены, дневная норма новых слов выбрана.'),
         h('button', { onclick: () => navigate('settings') }, 'Изменить норму или списки'));
     }
-    session = { queue, done: 0, correct: 0, total: queue.length };
+    session = { queue, done: 0, seen: new Set(), correct: 0 };
+    last = null;
   }
-  return questionView(session);
+  const s = session;
+  if (s.queue.length === 0) {
+    const more = buildReadingQueue(data, allWords()).length;
+    return h('section', { class: 'train done' },
+      lastAnswerPanel(s, () => render()),
+      h('h2', null, 'Тренировка закончена'),
+      h('p', null, `Ответов: ${s.done}, верно с первого раза: ${s.correct} из ${s.seen.size}.`),
+      h('div', { class: 'row center' },
+        h('button', { class: 'primary', onclick: () => navigate('home') }, 'На главную'),
+        more ? h('button', { onclick: () => { session = null; last = null; render(); } }, `Ещё ${more}`) : null),
+    );
+  }
+  return questionView(s);
 }
 
-const firstAttempt = new Set<string>();
+/** Плашка с прошлым ответом и возможностью поменять оценку. */
+function lastAnswerPanel(s: Session, onChange: () => void): Node | null {
+  const l = last;
+  if (!l) return null;
+  const w = l.word;
+  const ok = l.rating !== Rating.Again;
+  const card = data.progress[w.id]?.cards.reading;
+  const options = h('div', { class: 'regrade', hidden: true });
+  const fill = () => {
+    options.replaceChildren(...([Rating.Again, Rating.Hard, Rating.Good, Rating.Easy] as Grade[]).map((g) => {
+      const label = g === Rating.Good && !l.typedCorrect ? 'Засчитать (опечатка)' : GRADE_LABEL[g];
+      return h('button', { class: `small${g === l.rating ? ' current' : ''}`, onclick: () => { regradeLast(s, g); onChange(); } }, label);
+    }));
+  };
+  fill();
+  return h('div', { class: `last ${ok ? 'ok' : 'bad'}` },
+    h('div', { class: 'last-main' },
+      h('span', { class: 'mark' }, ok ? '✓' : '✗'),
+      h('span', { class: 'jp', lang: 'ja' }, w.forms[0]),
+      h('span', { class: 'jp reading', lang: 'ja' }, w.readings.join('・')),
+      h('span', { class: 'mean' }, meaningOf(w)),
+    ),
+    h('div', { class: 'last-sub' },
+      l.answer ? h('span', null, 'Ваш ответ: ', h('b', { lang: 'ja' }, l.answer)) : h('span', null, 'Ответ не введён'),
+      h('span', null, `Оценка: ${GRADE_LABEL[l.rating]}`, card ? ` · снова через ${formatInterval(l.at, card.due)}` : ''),
+      h('button', { class: 'small link', onclick: () => { options.hidden = !options.hidden; } }, 'Изменить оценку'),
+    ),
+    options,
+  );
+}
 
 function questionView(s: Session): Node {
   const item = s.queue[0];
   const w = item.word;
   const input = h('input', { class: 'answer', type: 'text', placeholder: 'чтение: каной или ромадзи', autocomplete: 'off', spellcheck: false, lang: 'ja' }) as HTMLInputElement;
   bindKana(input, { IMEMode: 'toHiragana' });
-  const result = h('div', { class: 'result' });
-  const progress = h('div', { class: 'progress' },
-    h('div', { class: 'bar', style: `width:${(100 * s.done) / Math.max(1, s.done + s.queue.length)}%` }),
-  );
-
-  let answered = false;
-  const submit = (giveUp = false) => {
-    if (answered) return;
-    const raw = giveUp ? '' : toHiragana(input.value.trim());
-    if (!giveUp && !raw) { input.focus(); return; }
-    answered = true;
-    input.disabled = true;
-    const ok = !giveUp && isCorrectReading(raw, w.readings);
-    showResult(ok, raw);
+  const notice = h('div', { class: 'notice' });
+  const panelSlot = h('div', { class: 'last-slot' });
+  const meta = h('div', { class: 'meta' });
+  const bar = h('div', { class: 'bar' });
+  const refresh = () => {
+    panelSlot.replaceChildren(lastAnswerPanel(s, refresh) ?? '');
+    meta.textContent = `${item.isNew ? 'новое слово' : 'повторение'} · ${w.level === 'custom' ? 'мои слова' : w.level} · осталось ${s.queue.length}`;
+    bar.style.width = `${(100 * s.done) / Math.max(1, s.done + s.queue.length)}%`;
   };
+  refresh();
 
-  let finished = false;
-  const finish = (rating: Grade, correct: boolean, answer: string) => {
-    if (finished) return;
-    finished = true;
-    const now = new Date();
-    const card = applyRating(data, scheduler, w.id, 'reading', rating, now);
-    data.log.push({ wordId: w.id, skill: 'reading', rating, correct, answer, mode: 'typed', at: now.toISOString() });
-    void saveProgress(data.progress);
-    void saveLog(data.log);
+  let done = false;
+  const next = (rating: Grade, answer: string, typedCorrect: boolean) => {
+    if (done) return;
+    done = true;
     s.queue.shift();
-    s.done++;
-    if (!firstAttempt.has(w.id)) {
-      firstAttempt.add(w.id);
-      if (correct) s.correct++;
-    }
-    // Если FSRS просит показать слово ещё раз в ближайшие 20 минут — оставляем его в этой тренировке.
-    if (card.due.getTime() - now.getTime() < 20 * 60_000) {
-      const pos = Math.min(s.queue.length, 4);
-      s.queue.splice(pos, 0, { word: w, isNew: false });
-    }
-    if (s.queue.length === 0) firstAttempt.clear();
+    gradeWord(s, w, rating, answer, typedCorrect);
     render();
   };
 
-  const showResult = (ok: boolean, raw: string) => {
-    const iv = previewIntervals(data, scheduler, w.id, 'reading');
-    const details = h('div', { class: 'details' },
-      h('div', { class: 'reading' }, w.readings.join('・')),
-      w.forms.length > 1 ? h('div', { class: 'forms' }, 'Варианты написания: ', w.forms.join('、')) : null,
-      h('div', { class: 'meaning' }, meaningOf(w)),
-      w.meaningRu && w.meaningEn ? h('div', { class: 'meaning-en' }, w.meaningEn) : null,
-    );
-    if (ok) {
-      const btn = (g: Grade, label: string, key: string) =>
-        h('button', { class: g === Rating.Good ? 'primary' : '', onclick: () => finish(g, true, raw) },
-          label, h('small', null, `${key} · ${iv[g]}`));
-      result.replaceChildren(
-        h('div', { class: 'verdict ok' }, '✓ Верно', raw !== w.readings[0] ? ` (${raw})` : ''),
-        details,
-        h('div', { class: 'grades' }, btn(Rating.Hard, 'Трудно', '1'), btn(Rating.Good, 'Хорошо', 'Enter'), btn(Rating.Easy, 'Легко', '3')),
+  const submit = (giveUp = false) => {
+    if (done) return;
+    const raw = giveUp ? '' : toHiragana(input.value.trim());
+    if (!giveUp && !raw) { input.focus(); return; }
+    const verdict = giveUp ? 'wrong' : checkReading(raw, w);
+    if (verdict === 'alt') {
+      // Чтение существует, но загадано другое: не ошибка, даём ответить ещё раз.
+      notice.replaceChildren(
+        h('b', { lang: 'ja' }, raw), ` — тоже чтение ${w.forms[0]}, но здесь загадано другое. `,
+        h('span', { class: 'hint' }, 'Подсказка: ', meaningOf(w)),
       );
-      setKeyHandler((e) => {
-        if (e.key === 'Enter' || e.key === '2') { e.preventDefault(); finish(Rating.Good, true, raw); }
-        else if (e.key === '1') finish(Rating.Hard, true, raw);
-        else if (e.key === '3') finish(Rating.Easy, true, raw);
-      });
-    } else {
-      result.replaceChildren(
-        h('div', { class: 'verdict bad' }, raw ? `✗ Неверно: ${raw}` : '✗ Не вспомнил'),
-        details,
-        h('div', { class: 'grades' },
-          h('button', { class: 'primary', onclick: () => finish(Rating.Again, false, raw) }, 'Дальше', h('small', null, `Enter · снова через ${iv[Rating.Again]}`)),
-          raw ? h('button', { onclick: () => finish(Rating.Good, true, raw) }, 'Засчитать', h('small', null, 'опечатка · ' + iv[Rating.Good])) : null,
-        ),
-      );
-      setKeyHandler((e) => { if (e.key === 'Enter') { e.preventDefault(); finish(Rating.Again, false, raw); } });
+      input.value = '';
+      input.focus();
+      return;
     }
+    next(verdict === 'correct' ? Rating.Good : Rating.Again, raw, verdict === 'correct');
   };
 
   input.addEventListener('keydown', (e) => {
@@ -241,17 +313,18 @@ function questionView(s: Session): Node {
   setKeyHandler(null);
   queueMicrotask(() => input.focus());
 
-  const remaining = s.queue.length;
   return h('section', { class: 'train' },
-    progress,
-    h('div', { class: 'meta' }, item.isNew ? 'новое слово' : 'повторение', ' · ', w.level === 'custom' ? 'мои слова' : w.level, ` · осталось ${remaining}`),
+    h('div', { class: 'progress' }, bar),
+    panelSlot,
+    meta,
     h('div', { class: 'kanji', lang: 'ja' }, w.forms[0]),
     h('div', { class: 'answer-row' }, input,
       h('button', { class: 'primary', onclick: () => submit() }, 'Проверить'),
       h('button', { onclick: () => submit(true) }, 'Не знаю')),
-    result,
+    notice,
   );
 }
+
 
 // ---------- Слова ----------
 
@@ -444,5 +517,5 @@ function settingsView(): Node {
   scheduler = makeScheduler(data.settings.retention);
   render();
   // Для отладки и автотестов.
-  (window as unknown as Record<string, unknown>).__jvt = { get data() { return data; } };
+  (window as unknown as Record<string, unknown>).__jvt = { get data() { return data; }, get session() { return session; }, render };
 })();

@@ -82,7 +82,14 @@ export function parsePastedList(text: string, existingCustom: Word[]): ParsedLin
 }
 
 export function makeCustomWord(p: ParsedLine): Word {
+  // Другие чтения того же написания берём из встроенных списков, если слово там есть.
+  const alt = new Set<string>();
+  for (const w of BUILTIN_WORDS) {
+    if (!w.forms.includes(p.form)) continue;
+    for (const r of [...w.readings, ...(w.altReadings ?? [])]) if (r !== p.reading) alt.add(r);
+  }
   return {
+    ...(alt.size ? { altReadings: [...alt] } : {}),
     id: `my-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`,
     forms: [p.form],
     readings: [p.reading],

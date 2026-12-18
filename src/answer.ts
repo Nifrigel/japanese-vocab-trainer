@@ -15,3 +15,15 @@ export function isCorrectReading(answer: string, readings: string[]): boolean {
   if (!a) return false;
   return readings.some((r) => normalizeReading(r) === a);
 }
+
+export type ReadingVerdict = 'correct' | 'alt' | 'wrong';
+
+/**
+ * 'alt' — ответ совпал с другим словарным чтением того же написания
+ * (например, ひらく для 開く, когда загадано あく). Это не ошибка.
+ */
+export function checkReading(answer: string, word: { readings: string[]; altReadings?: string[] }): ReadingVerdict {
+  if (isCorrectReading(answer, word.readings)) return 'correct';
+  if (word.altReadings && isCorrectReading(answer, word.altReadings)) return 'alt';
+  return 'wrong';
+}

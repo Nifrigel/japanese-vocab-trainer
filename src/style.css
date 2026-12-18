@@ -74,3 +74,19 @@ tr.duplicate td { opacity: .55; }
 .settings .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; max-width: 360px; }
 .check { display: flex; gap: 6px; align-items: center; }
 .row { display: flex; gap: 8px; flex-wrap: wrap; }
+.last-slot { width: 100%; }
+.last { width: 100%; border: 1px solid var(--line); border-left: 4px solid var(--ok); border-radius: 10px; background: var(--panel); padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; }
+.last.bad { border-left-color: var(--bad); }
+.last-main { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.last-main .mark { font-weight: 700; color: var(--ok); }
+.last.bad .last-main .mark { color: var(--bad); }
+.last-main .jp { font-size: 22px; }
+.last-main .reading { color: var(--accent); }
+.last-main .mean { color: var(--muted); font-size: 14px; }
+.last-sub { display: flex; gap: 14px; align-items: center; color: var(--muted); font-size: 13px; flex-wrap: wrap; }
+button.link { border: none; background: none; text-decoration: underline; color: var(--muted); padding: 0; }
+.regrade { display: flex; gap: 6px; flex-wrap: wrap; }
+.regrade[hidden] { display: none; }
+.regrade .current { border-color: var(--accent); font-weight: 600; }
+.notice { min-height: 24px; text-align: center; max-width: 640px; }
+.row.center { justify-content: center; }

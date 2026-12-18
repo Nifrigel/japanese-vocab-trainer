@@ -26,3 +26,20 @@ describe('проверка чтения', () => {
     expect(isCorrectReading('', ['あ'])).toBe(false);
   });
 });
+
+import { checkReading } from './answer';
+import { BUILTIN_WORDS } from './words';
+
+describe('другие чтения из словаря', () => {
+  const aku = BUILTIN_WORDS.find((w) => w.forms[0] === '開く' && w.readings[0] === 'あく')!;
+  it('開く: hiraku — это другое чтение, а не ошибка', () => {
+    expect(checkReading('hiraku', aku)).toBe('alt');
+    expect(checkReading('aku', aku)).toBe('correct');
+    expect(checkReading('akeru', aku)).toBe('wrong');
+  });
+  it('上手: uwate — другое чтение', () => {
+    const jouzu = BUILTIN_WORDS.find((w) => w.forms[0] === '上手')!;
+    expect(checkReading('uwate', jouzu)).toBe('alt');
+    expect(checkReading('jouzu', jouzu)).toBe('correct');
+  });
+});

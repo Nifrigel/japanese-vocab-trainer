@@ -1,11 +1,13 @@
 """Собирает src/data/words.json из списков JLPT N5/N4 и русских значений JMdict.
 
 Использование:
-  python3 scripts/build_words.py <n5.csv> <n4.csv> <jmdict-rus.json.zip>
+  python3 scripts/build_words.py <n5.csv> <n4.csv> <jmdict-rus.json.zip> <jmdict-eng.json.zip>
 
 Источники:
   * n5.csv, n4.csv — https://github.com/jamsinclair/open-anki-jlpt-decks (src/), MIT;
     данные восходят к спискам Джонатана Уоллера (tanos.co.uk, CC BY).
+  * jmdict-eng-*.json.zip — полный JMdict, из него берутся другие чтения того же написания
+    (например, 開く: あく и ひらく), чтобы не засчитывать их как ошибку.
   * jmdict-rus-*.json.zip — https://github.com/scriptin/jmdict-simplified (релизы),
     производное от JMdict (EDRDG), CC BY-SA 4.0.
 """
@@ -60,6 +62,28 @@ def rus_meaning(entry):
     return '; '.join(parts[:4])
 
 
+SKIP_KANA_TAGS = {'sk', 'ik', 'ok'}  # только для поиска, нестандартные, устаревшие
+
+
+def load_readings_by_kanji(path):
+    """Все чтения каждого написания по полному JMdict."""
+    z = zipfile.ZipFile(path)
+    data = json.loads(z.read(z.namelist()[0]))
+    out = {}
+    for w in data['words']:
+        for k in w['kanji']:
+            if 'sK' in k['tags']:
+                continue
+            for r in w['kana']:
+                if set(r['tags']) & SKIP_KANA_TAGS:
+                    continue
+                if '*' in r['appliesToKanji'] or k['text'] in r['appliesToKanji']:
+                    lst = out.setdefault(k['text'], [])
+                    if r['text'] not in lst:
+                        lst.append(r['text'])
+    return out
+
+
 def is_common(entry):
     return any(k['common'] for k in entry['kanji'] + entry['kana'])
 
@@ -81,8 +105,9 @@ def find_entry(forms, readings, by_kanji, by_kana):
     return cands[0]
 
 
-def main(n5, n4, rus):
+def main(n5, n4, rus, eng):
     by_kanji, by_kana = load_rus(rus)
+    readings_by_kanji = load_readings_by_kanji(eng)
     words, seen, stats = [], set(), {}
     for level, path in (('N5', n5), ('N4', n4)):
         st = stats.setdefault(level, {'total': 0, 'kanji': 0, 'ru': 0})
@@ -96,6 +121,12 @@ def main(n5, n4, rus):
             entry = find_entry(forms, readings, by_kanji, by_kana)
             ru = rus_meaning(entry) if entry else ''
             has_kanji = any(KANJI_RE.search(f) for f in forms)
+            own = {clean(r) for r in readings}
+            alt = []
+            for f in forms:
+                for r in readings_by_kanji.get(clean(f), []):
+                    if r not in own and r not in alt:
+                        alt.append(r)
             words.append({
                 'id': f"{level.lower()}-{row['guid']}",
                 'forms': forms,
@@ -104,13 +135,15 @@ def main(n5, n4, rus):
                 'meaningRu': ru,
                 'level': level,
                 'hasKanji': has_kanji,
+                **({'altReadings': alt} if alt else {}),
             })
             st['total'] += 1
             st['kanji'] += has_kanji
             st['ru'] += bool(ru)
+            st['alt'] = st.get('alt', 0) + bool(alt and has_kanji)
     json.dump(words, open('src/data/words.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print(json.dumps(stats, ensure_ascii=False))
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])

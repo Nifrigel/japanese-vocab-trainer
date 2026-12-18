@@ -32,46 +32,76 @@ describe('приложение в браузере (happy-dom)', () => {
     expect($('.hero .big').textContent).toBe('10');
   });
 
-  it('верный ответ ромадзи, неверный ответ и «Не знаю»', async () => {
+  it('ответ сразу оценивается, прошлый ответ видно и можно переоценить', async () => {
     nav('Тренировка');
     await tick();
     const word1 = byForm($('.kanji').textContent!);
     answer(toRomaji(word1.readings[0]));
     await tick();
-    expect($('.verdict').textContent).toContain('Верно');
-    pressDoc('Enter');
-    await tick();
-    const c1 = data().progress[word1.id].cards.reading!;
-    expect(c1.state).not.toBe(State.New);
-    expect(c1.due.getTime()).toBeGreaterThan(Date.now());
-
+    // без лишнего клика: сразу следующее слово, а сверху плашка с прошлым ответом
     const word2 = byForm($('.kanji').textContent!);
     expect(word2.id).not.toBe(word1.id);
+    expect($('.last').className).toContain('ok');
+    expect($('.last-main').textContent).toContain(word1.readings[0]);
+    expect($('.last-sub').textContent).toContain('Хорошо');
+    const c1 = data().progress[word1.id].cards.reading!;
+    expect(c1.state).not.toBe(State.New);
+    expect(data().log[0]).toMatchObject({ wordId: word1.id, rating: 3, correct: true });
+
+    // ошибка — тоже сразу дальше, правильное чтение в плашке
     answer('zzz');
     await tick();
-    expect($('.verdict').textContent).toContain('Неверно');
-    expect($('.details .reading').textContent).toContain(word2.readings[0]);
-    pressDoc('Enter');
-    await tick();
+    expect($('.last').className).toContain('bad');
+    expect($('.last-main').textContent).toContain(word2.readings[0]);
+    expect($('.last-sub').textContent).toContain('zzz');
     const c2 = data().progress[word2.id].cards.reading!;
     expect(c2.due.getTime() - Date.now()).toBeLessThan(10 * 60_000);
-    expect(data().log.map((e) => e.correct)).toEqual([true, false]);
+    expect(data().log[1]).toMatchObject({ rating: 1, correct: false });
 
+    // «Засчитать (опечатка)» переоценивает прошлый ответ без повторного журнала
+    const shown = $('.kanji').textContent;
+    $$('.regrade button').find((b) => b.textContent === 'Засчитать (опечатка)')!.click();
+    await tick();
+    expect(data().log.length).toBe(2);
+    expect(data().log[1]).toMatchObject({ rating: 3, correct: true });
+    expect(data().progress[word2.id].cards.reading!.reps).toBe(1);
+    expect($('.last').className).toContain('ok');
+    expect($('.kanji').textContent).toBe(shown);
+
+    // «Не знаю»
     $$('.answer-row button').find((b) => b.textContent === 'Не знаю')!.click();
     await tick();
-    expect($('.verdict').textContent).toContain('Не вспомнил');
-    pressDoc('Enter');
-    await tick();
+    expect($('.last-sub').textContent).toContain('Ответ не введён');
     expect(data().log.length).toBe(3);
-    // все три слова ещё в шаге обучения (повтор через минуты), поэтому вернулись в очередь: 7 + 3
-    expect($('.meta').textContent).toContain('осталось 10');
+    expect(data().log[2].correct).toBe(false);
+  });
+
+  it('другое словарное чтение не считается ошибкой и даёт ответить ещё раз', async () => {
+    const jvt = (window as unknown as { __jvt: { session: { queue: { word: unknown; isNew: boolean }[] }; render: () => void } }).__jvt;
+    const aku = BUILTIN_WORDS.find((x) => x.forms[0] === '開く' && x.readings[0] === 'あく')!;
+    jvt.session.queue.unshift({ word: aku, isNew: true });
+    jvt.render();
+    await tick();
+    expect($('.kanji').textContent).toBe('開く');
+    const logLen = data().log.length;
+    answer('hiraku');
+    await tick();
+    expect($('.kanji').textContent).toBe('開く');
+    expect($('.notice').textContent).toContain('загадано другое');
+    expect(data().log.length).toBe(logLen);
+    expect(($('input.answer') as HTMLInputElement).value).toBe('');
+    answer('aku');
+    await tick();
+    expect(data().log.length).toBe(logLen + 1);
+    expect(data().log[logLen]).toMatchObject({ wordId: aku.id, correct: true });
   });
 
   it('прогресс сохраняется в IndexedDB', async () => {
     await tick(50);
     const stored = await loadData();
-    expect(Object.keys(stored.progress).length).toBe(3);
-    expect(stored.log.length).toBe(3);
+    expect(Object.keys(stored.progress).length).toBe(4);
+    expect(stored.log.length).toBe(4);
+    expect(stored.log[1].correct).toBe(true);
     expect(stored.progress[stored.log[0].wordId].cards.reading!.due).toBeInstanceOf(Date);
   });
 

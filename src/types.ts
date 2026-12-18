@@ -12,6 +12,11 @@ export interface Word {
   forms: string[];
   /** Допустимые чтения каной. */
   readings: string[];
+  /**
+   * Другие словарные чтения того же написания (по JMdict). Такой ответ не считается
+   * ошибкой: приложение сообщает, что загадано другое чтение, и даёт ответить ещё раз.
+   */
+  altReadings?: string[];
   meaningEn: string;
   meaningRu: string;
   level: Level;

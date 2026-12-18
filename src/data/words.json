@@ -101,7 +101,10 @@
 "meaningEn": "fall (season)",
 "meaningRu": "осень; осенний; (перен.) время, период",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とき"
+]
 },
 {
 "id": "n5-m[4![DH*c~",
@@ -114,7 +117,10 @@
 "meaningEn": "to open, to become open",
 "meaningRu": "открываться, раскрываться; открываться (о начале чего-л.); быть пустым; быть свободным (о месте)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ひらく"
+]
 },
 {
 "id": "n5-y.#AVx@-k>",
@@ -127,7 +133,11 @@
 "meaningEn": "to open (v.t.)",
 "meaningRu": "открывать; освобождать (оставляя пустым); выливать, высыпать (и т. п. (опорожняя что-л.); [рас]светать",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ひらける",
+"はだける"
+]
 },
 {
 "id": "n5-Hp0]9?Ae.w",
@@ -153,7 +163,11 @@
 "meaningEn": "morning",
 "meaningRu": "утро; утром; наступает утро",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ちょう",
+"あした"
+]
 },
 {
 "id": "n5-wWUR=G6*(U",
@@ -179,7 +193,10 @@
 "meaningEn": "day after tomorrow",
 "meaningRu": "послезавтра; 1. послезавтра, через два дня; 2. послезавтрашний день",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"みょうごにち"
+]
 },
 {
 "id": "n5-m.INsC.wC2",
@@ -193,7 +210,11 @@
 "meaningEn": "foot; leg",
 "meaningRu": "ноги; (перен.) шаг; лапа; ласта",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"そく",
+"きゃく"
+]
 },
 {
 "id": "n5-xZI7N3AauN",
@@ -206,7 +227,11 @@
 "meaningEn": "tomorrow",
 "meaningRu": "завтрашний день; завтра; 1. завтрашний день; 2. завтра",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あす",
+"みょうにち"
+]
 },
 {
 "id": "n5-P>AI.lx+Jq",
@@ -232,7 +257,10 @@
 "meaningEn": "to play; to spend time pleasantly; to hang out",
 "meaningRu": "играть (тж. и в какую-л. игру); развлекаться, забавляться; гулять; вести весёлую (беспутную) жизнь, кутить",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"すさぶ"
+]
 },
 {
 "id": "n5-tk[pUMy0{i",
@@ -245,7 +273,10 @@
 "meaningEn": "warm",
 "meaningRu": "тёплый (о погоде, воздухе); (прям. и перен.) тёплый",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あったかい"
+]
 },
 {
 "id": "n5-DaKiPvzaex",
@@ -258,7 +289,19 @@
 "meaningEn": "head",
 "meaningRu": "голова; (перен.) голова, ум; мысли; с головой, сообразительный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とう",
+"かしら",
+"がしら",
+"どたま",
+"かぶし",
+"こうべ",
+"ず",
+"かぶり",
+"つむり",
+"つむ"
+]
 },
 {
 "id": "n5-h)6JB@Q5Rj",
@@ -349,7 +392,14 @@
 "meaningEn": "afterwards (later); in the future; the rest; since then",
 "meaningRu": "позади; сзади (при движении); за (чем-л.), позади (чего-л.); задний, последний",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"のち",
+"うしろ",
+"しり",
+"ご",
+"しりえ"
+]
 },
 {
 "id": "n5-dwd.i?n%,!",
@@ -375,7 +425,12 @@
 "meaningEn": "(my) older brother (humble)",
 "meaningRu": "старший брат",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けい",
+"にい",
+"このかみ"
+]
 },
 {
 "id": "n5-IX6p9}CO.e",
@@ -388,7 +443,11 @@
 "meaningEn": "(my) older sister (humble)",
 "meaningRu": "старшая сестра",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"し",
+"ねえ"
+]
 },
 {
 "id": "n5-wZ/2ki)d+f",
@@ -453,7 +512,10 @@
 "meaningEn": "generous, sweet",
 "meaningRu": "сладкий; (обр.) слащавый; недосоленный; недостаточно крепкий (острый), слабый (о табаке, вине, уксусе и т. п.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"うまい"
+]
 },
 {
 "id": "n5-l$B(J(k,y1",
@@ -466,7 +528,10 @@
 "meaningEn": "not very; surplus",
 "meaningRu": "слишком, чересчур, очень; излишек, избыток; остаток; излишний, избыточный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あんまり"
+]
 },
 {
 "id": "n5-PaXlv})<8_",
@@ -492,7 +557,10 @@
 "meaningEn": "(hard) candy",
 "meaningRu": "тянучка (конфета)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"たがね"
+]
 },
 {
 "id": "n5-H=[cc$xhzR",
@@ -598,7 +666,10 @@
 "meaningEn": "to say",
 "meaningRu": "говорить; сказать; называться; сказать, заметить",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ゆう"
+]
 },
 {
 "id": "n5-QGc`#y1e97",
@@ -611,7 +682,15 @@
 "meaningEn": "house, home",
 "meaningRu": "дом; [свой] дом, семья; домашний, семейный; (перен.) родовое имя",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"うち",
+"け",
+"や",
+"か",
+"んち",
+"ち"
+]
 },
 {
 "id": "n5-r5L~xW!JP9",
@@ -716,7 +795,10 @@
 "meaningEn": "busy (people, days)",
 "meaningRu": "занятый; занятой",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"せわしい"
+]
 },
 {
 "id": "n5-O@@jk^&oQ8",
@@ -742,7 +824,16 @@
 "meaningEn": "one",
 "meaningRu": "один",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ひとつ",
+"イー",
+"いっち",
+"ひと",
+"ひ",
+"ひい",
+"いつ"
+]
 },
 {
 "id": "n5-Q/Fb^F]yhk",
@@ -755,7 +846,14 @@
 "meaningEn": "one day (duration)",
 "meaningRu": "[один] день; в день; однодневный; целый (весь) день",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いちじつ",
+"つきたち",
+"ついたち",
+"ひとひ",
+"いっぴ"
+]
 },
 {
 "id": "n5-y&ds7j((mb",
@@ -768,7 +866,10 @@
 "meaningEn": "best (most), first, number one",
 "meaningRu": "первый [номер]; занимать первое место; приходить [к финишу] первым; первый",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ひとつがい"
+]
 },
 {
 "id": "n5-oGX1~x%YQo",
@@ -859,7 +960,10 @@
 "meaningEn": "now",
 "meaningRu": "теперь, сейчас; теперешний, нынешний; отныне; впредь",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こん"
+]
 },
 {
 "id": "n5-xQ(-U#d9Tp",
@@ -885,7 +989,10 @@
 "meaningEn": "younger sister (humble)",
 "meaningRu": "младшая сестра",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いも"
+]
 },
 {
 "id": "n5-pj6@51cCNZ",
@@ -898,7 +1005,10 @@
 "meaningEn": "disagreeable, detestable, unpleasant",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"や"
+]
 },
 {
 "id": "n5-E5~,8$6,oj",
@@ -911,7 +1021,12 @@
 "meaningEn": "entrance",
 "meaningRu": "вход; въезд, подъезд; [входная] дверь, ворота",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いりくち",
+"はいりぐち",
+"はいりくち"
+]
 },
 {
 "id": "n5-wfzvV]4NOO",
@@ -924,7 +1039,10 @@
 "meaningEn": "(humble) to be (animate), to exist",
 "meaningRu": "быть, находиться (о людях, реже о животных); присутствовать; жить, проживать (о людях); водиться (о животных)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おる"
+]
 },
 {
 "id": "n5-j|TF$iBC;9",
@@ -963,7 +1081,11 @@
 "meaningEn": "color",
 "meaningRu": "цвет, окраска; оттенок, тон; краска; цвет лица (кожи)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しょく",
+"しき"
+]
 },
 {
 "id": "n5-jV7cB[WgxE",
@@ -989,7 +1111,12 @@
 "meaningEn": "above (up, top, etc.), over, on top of",
 "meaningRu": "вверху наверху; выше; сверху; вверх, наверх",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"うわ",
+"かみ",
+"じょう"
+]
 },
 {
 "id": "n5-s:DnwS1iNM",
@@ -1223,7 +1350,10 @@
 "meaningEn": "Yen",
 "meaningRu": "иена; круг",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"まる"
+]
 },
 {
 "id": "n5-ArKUTnLoi2",
@@ -1314,7 +1444,11 @@
 "meaningEn": "great number of people",
 "meaningRu": "много народу; большая компания; толпа [людей]; многочисленный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"たいぜい",
+"たいせい"
+]
 },
 {
 "id": "n5-JmU7?0Aw7)",
@@ -1432,7 +1566,12 @@
 "meaningEn": "uncle, middle-aged man",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おじ",
+"はくふ",
+"えおじ"
+]
 },
 {
 "id": "n5-OnBGSorIYO",
@@ -1536,7 +1675,12 @@
 "meaningEn": "younger brother",
 "meaningRu": "(связ.) младший брат; младший брат",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"てい",
+"おとと",
+"おと"
+]
 },
 {
 "id": "n5-QC9-<k]D|G",
@@ -1549,7 +1693,13 @@
 "meaningEn": "man, male",
 "meaningRu": "мужчина; мужской пол; [настоящий] мужчина; стать [настоящим] мужчиной (о мальчике)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おのこ",
+"お",
+"なん",
+"だん"
+]
 },
 {
 "id": "n5-mDCUq=3c&Y",
@@ -1562,7 +1712,10 @@
 "meaningEn": "boy",
 "meaningRu": "мальчик",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おのこ"
+]
 },
 {
 "id": "n5-n^WNNS^t5D",
@@ -1575,7 +1728,11 @@
 "meaningEn": "the day before yesterday",
 "meaningRu": "1. позапрошлый день; 2. позавчера, третьего дня; позавчера, третьего дня; позавчера",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おとつい",
+"いっさくじつ"
+]
 },
 {
 "id": "n5-i$lVvl^Y,~",
@@ -1601,7 +1758,13 @@
 "meaningEn": "adult",
 "meaningRu": "(сущ.); взрослый; стать взрослым; вырасти, возмужать",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"たいじん",
+"だいにん",
+"うし",
+"おおびと"
+]
 },
 {
 "id": "n5-GVf+XC=Lx4",
@@ -1627,7 +1790,10 @@
 "meaningEn": "same, identical",
 "meaningRu": "одинаковый, такой же самый; такой же как…; тот же",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おんなじ"
+]
 },
 {
 "id": "n5-c-e]c9shpL",
@@ -1823,7 +1989,12 @@
 "meaningEn": "woman, female",
 "meaningRu": "женщина",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じょ",
+"め",
+"おみな"
+]
 },
 {
 "id": "n5-n^ma[3kYmi",
@@ -1836,7 +2007,10 @@
 "meaningEn": "girl",
 "meaningRu": "девочка",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"めのこ"
+]
 },
 {
 "id": "n5-dwW`SX||PF",
@@ -1862,7 +2036,11 @@
 "meaningEn": "counter for stories (floors) of a building",
 "meaningRu": "(в сочет. с числ.) этаж; ярус",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しな",
+"きざはし"
+]
 },
 {
 "id": "n5-K:<1s^}$O$",
@@ -1927,7 +2105,10 @@
 "meaningEn": "shopping",
 "meaningRu": "покупки; покупка (действие); делать покупки; покупка (купленная вещь)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かいもん"
+]
 },
 {
 "id": "n5-Q.3jlQZyvW",
@@ -1979,7 +2160,11 @@
 "meaningEn": "face (body part)",
 "meaningRu": "лицо; (замещает понятия сам, человек:); вид; (связ., перен.) честь, лицо, престиж, репутация",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かんばせ",
+"がお"
+]
 },
 {
 "id": "n5-yajlZ<1W@=",
@@ -2005,7 +2190,10 @@
 "meaningEn": "a lock; a key",
 "meaningRu": "(прям. и перен.) ключ",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けん"
+]
 },
 {
 "id": "n5-ytOa}oy+zO",
@@ -2031,7 +2219,11 @@
 "meaningEn": "student",
 "meaningRu": "учащийся, студент; слушатель (курсов и т. п.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"がくしょう",
+"がくそう"
+]
 },
 {
 "id": "n5-p^^qFJHF)[",
@@ -2083,7 +2275,10 @@
 "meaningEn": "umbrella, parasol",
 "meaningRu": "зонт, зонтик",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"からかさ"
+]
 },
 {
 "id": "n5-yag&XA]F86",
@@ -2109,7 +2304,11 @@
 "meaningEn": "wind, breeze",
 "meaningRu": "ветер; безветренный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ふり",
+"ふう"
+]
 },
 {
 "id": "n5-G#zadB[Bd,",
@@ -2122,7 +2321,10 @@
 "meaningEn": "cold, flu",
 "meaningRu": "простуда",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ふうじゃ"
+]
 },
 {
 "id": "n5-GtdTiap.Os",
@@ -2135,7 +2337,13 @@
 "meaningEn": "-- honorific form for 人 (ひと) --; way of doing",
 "meaningRu": "способ, манера; сторона; работник; (после имени на адресе) для передачи (такому-то)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ほう",
+"さま",
+"がた",
+"へ"
+]
 },
 {
 "id": "n5-jwBW:Yf?[N",
@@ -2174,7 +2382,11 @@
 "meaningEn": "month of year",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"つき",
+"げつ"
+]
 },
 {
 "id": "n5-jMUlk]n4bL",
@@ -2226,7 +2438,12 @@
 "meaningEn": "corner (e.g., desk, pavement)",
 "meaningRu": "угол (внешний); уголок (книги); (стр.) острый угол",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かく",
+"つの",
+"すみ"
+]
 },
 {
 "id": "n5-M4T~@ehWYB",
@@ -2252,7 +2469,12 @@
 "meaningEn": "(flower) vase",
 "meaningRu": "ваза (цветочная)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"はながめ",
+"かへい",
+"けびょう"
+]
 },
 {
 "id": "n5-v~,/++9.ks",
@@ -2278,7 +2500,10 @@
 "meaningEn": "paper",
 "meaningRu": "бумага",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"し"
+]
 },
 {
 "id": "n5-m@gkXGnk1!",
@@ -2317,7 +2542,11 @@
 "meaningEn": "hot and spicy; salty",
 "meaningRu": "острый (на вкус); горький; крепкий (о табаке, уксусе и т. п.); крепко солёный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"つらい",
+"づらい"
+]
 },
 {
 "id": "n5-x=d[R_7msH",
@@ -2330,7 +2559,11 @@
 "meaningEn": "body; health",
 "meaningRu": "тело; телосложение, фигура; (перен.) здоровье; (замещает понятия сам, человек:)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"たい",
+"てい"
+]
 },
 {
 "id": "n5-EV_.CiOUqY",
@@ -2369,7 +2602,10 @@
 "meaningEn": "light, non-serious, minor",
 "meaningRu": "лёгкий (по весу, по ощущению тяжести); лёгкий (не трудный); лёгкий (не серьёзный, не тяжёлый); скромный, незначительный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かろい"
+]
 },
 {
 "id": "n5-l)iLA}_6t!",
@@ -2409,7 +2645,11 @@
 "meaningEn": "river",
 "meaningRu": "река",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"がわ",
+"ホー"
+]
 },
 {
 "id": "n5-ks2wGx4U0-",
@@ -2422,7 +2662,13 @@
 "meaningEn": "~ side",
 "meaningRu": "сторона, бок; ряд, шеренга; сторона (в переговорах, конфликтах и т. п; часто не переводится)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"そば",
+"かわ",
+"かたわら",
+"そく"
+]
 },
 {
 "id": "n5-cM$xbG,Do&",
@@ -2435,7 +2681,10 @@
 "meaningEn": "cute, adorable",
 "meaningRu": "милый, славный; миловидный, хорошенький, прелестный; крошечный, маленький",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かわゆい"
+]
 },
 {
 "id": "n5-yx;[,(ZC<M",
@@ -2461,7 +2710,10 @@
 "meaningEn": "tree, wood, timber",
 "meaningRu": "дерево; дерево, деревцо; древесный; безлесный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もく"
+]
 },
 {
 "id": "n5-c$:@4*e3c*",
@@ -2474,7 +2726,11 @@
 "meaningEn": "yellow",
 "meaningRu": "жёлтый цвет",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こうしょく",
+"おうしょく"
+]
 },
 {
 "id": "n5-yw~rIwG)7I",
@@ -2526,7 +2782,10 @@
 "meaningEn": "north",
 "meaningRu": "север; северный; Кита (бывш. р-ны Одзи и Такиногава).); Кита",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ペー"
+]
 },
 {
 "id": "n5-gl.RMMgxvn",
@@ -2565,7 +2824,10 @@
 "meaningEn": "café",
 "meaningRu": "кафе, закусочная, чайная",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"きっちゃてん"
+]
 },
 {
 "id": "n5-GZ2eU+7^)f",
@@ -2578,7 +2840,10 @@
 "meaningEn": "postal (postage) stamps",
 "meaningRu": "[почтовая] марка",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"きれて"
+]
 },
 {
 "id": "n5-i@ntG+Gt0l",
@@ -2604,7 +2869,10 @@
 "meaningEn": "yesterday",
 "meaningRu": "вчера; 1. вчерашний день; 2. вчера; вчерашний",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さくじつ"
+]
 },
 {
 "id": "n5-PCz+i!/c^t",
@@ -2617,7 +2885,14 @@
 "meaningEn": "nine",
 "meaningRu": "девять",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"く",
+"ここの",
+"この",
+"ここ",
+"チュー"
+]
 },
 {
 "id": "n5-HN>QIS,sa)",
@@ -2656,7 +2931,12 @@
 "meaningEn": "today, this day",
 "meaningRu": "сегодня; этот (нынешний) день; сегодняшний; [в] этот день",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こんにち",
+"こんち",
+"こんじつ"
+]
 },
 {
 "id": "n5-jd>*%:rgPV",
@@ -2682,7 +2962,10 @@
 "meaningEn": "siblings (humble), brothers and sisters",
 "meaningRu": "брат; братья; собратья; сестра",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けいてい"
+]
 },
 {
 "id": "n5-zrXmT>AI2s",
@@ -2708,7 +2991,10 @@
 "meaningEn": "dislike",
 "meaningRu": "нелюбовь; отвращение, антипатия; не любить; не терпеть, питать отвращение",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぎらい"
+]
 },
 {
 "id": "n5-A;e]B2v]77",
@@ -2816,7 +3102,14 @@
 "meaningEn": "nine",
 "meaningRu": "девять",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"きゅう",
+"ここの",
+"この",
+"ここ",
+"チュー"
+]
 },
 {
 "id": "n5-e<qA>@afcN",
@@ -2829,7 +3122,10 @@
 "meaningEn": "medicine",
 "meaningRu": "лекарство; медикамент; средство; лечебный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"やく"
+]
 },
 {
 "id": "n5-wZXS53y~A",
@@ -2855,7 +3151,10 @@
 "meaningEn": "fruit",
 "meaningRu": "фрукт; фрукты, плоды",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かぶつ"
+]
 },
 {
 "id": "n5-ODcS@5Ag5;",
@@ -2868,7 +3167,11 @@
 "meaningEn": "job opening; mouth",
 "meaningRu": "рот; уста, губы; брать (класть) в рот; есть, пить",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"く",
+"こう"
+]
 },
 {
 "id": "n5-n}XPqtAFrb",
@@ -3000,7 +3303,10 @@
 "meaningEn": "to come",
 "meaningRu": "приходить, прибывать; приезжать; приходить в гости; приходить, наступать (о чём-л.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"きたる"
+]
 },
 {
 "id": "n5-Dp50G3U@L=",
@@ -3013,7 +3319,10 @@
 "meaningEn": "car, vehicle",
 "meaningRu": "повозка; экипаж; [ручная] тележка; [ломовая] телега",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しゃ"
+]
 },
 {
 "id": "n5-eM3bqzySWE",
@@ -3065,7 +3374,10 @@
 "meaningEn": "this morning",
 "meaningRu": "сегодня утром; (кн.); 1. это (сегодняшнее) утро; 2. сегодня утром",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こんちょう"
+]
 },
 {
 "id": "n5-kyBQ8>]kOz",
@@ -3104,7 +3416,10 @@
 "meaningEn": "marriage (get married)",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けっこん"
+]
 },
 {
 "id": "n5-py]#+qmS;#",
@@ -3156,7 +3471,11 @@
 "meaningEn": "counter for small items (e.g., fruits, cups)",
 "meaningRu": "(счётный суф. широкого применения); штука; (связ.) частное, индивидуальное",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"か",
+"つ"
+]
 },
 {
 "id": "n5-CPX]&C<[AA",
@@ -3169,7 +3488,12 @@
 "meaningEn": "five",
 "meaningRu": "пять",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いつ",
+"い",
+"ウー"
+]
 },
 {
 "id": "n5-OS-NJNma:q",
@@ -3182,7 +3506,10 @@
 "meaningEn": "word, language",
 "meaningRu": "слово; слова, речь; язык",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かたり"
+]
 },
 {
 "id": "n5-I!nU=ub,Sv",
@@ -3247,7 +3574,10 @@
 "meaningEn": "voice",
 "meaningRu": "голос; звук голоса; крик",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しょう"
+]
 },
 {
 "id": "n5-e4scbA,t~J",
@@ -3403,7 +3733,10 @@
 "meaningEn": "this year",
 "meaningRu": "1. этот год; 2. в этом году; этот (текущий) год; этого (нынешнего) года",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こんねん"
+]
 },
 {
 "id": "n5-EWtR7eO/R4",
@@ -3455,7 +3788,11 @@
 "meaningEn": "rice (cooked); meal",
 "meaningRu": "рис (варёный); еда; варёный рис; (перен.) еда",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おんいい",
+"おまんま"
+]
 },
 {
 "id": "n5-pIfdJ-gQ=x",
@@ -3587,7 +3924,11 @@
 "meaningEn": "~ years old",
 "meaningRu": "талант, дарование, отличные способности; талантливый, одарённый; способный (к чему-л.); ум, рассудок, интеллект",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とし",
+"とせ"
+]
 },
 {
 "id": "n5-xwbRMO4c<;",
@@ -3613,7 +3954,10 @@
 "meaningEn": "fish",
 "meaningRu": "рыба",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"うお"
+]
 },
 {
 "id": "n5-tGm0X7=@hF",
@@ -3626,7 +3970,11 @@
 "meaningEn": "future; recent, previous",
 "meaningRu": "первенство; впереди, первым; раньше (кого-л.); оказаться впереди",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さっき",
+"せん"
+]
 },
 {
 "id": "n5-F>Pt~gStbR",
@@ -3652,7 +4000,10 @@
 "meaningEn": "essay; composition",
 "meaningRu": "сочинение; (обр.) одни слова (а не дело)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さくもん"
+]
 },
 {
 "id": "n5-b|c|&{UKxH",
@@ -3678,7 +4029,10 @@
 "meaningEn": "counter for books",
 "meaningRu": "(счётный суф. для томов и книг)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さく"
+]
 },
 {
 "id": "n5-gVzfIhXfBF",
@@ -3717,7 +4071,10 @@
 "meaningEn": "cold (in reference to weather)",
 "meaningRu": "холодный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さぶい"
+]
 },
 {
 "id": "n5-C4/Z2oi:V>",
@@ -3756,7 +4113,11 @@
 "meaningEn": "three",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"み",
+"サン"
+]
 },
 {
 "id": "n5-C7E%FY>8|T",
@@ -3769,7 +4130,10 @@
 "meaningEn": "walk, stroll",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さんぽ"
+]
 },
 {
 "id": "n5-q%G#*K^0R+",
@@ -3782,7 +4146,12 @@
 "meaningEn": "four",
 "meaningRu": "четыре",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"よん",
+"よ",
+"スー"
+]
 },
 {
 "id": "n5-m]7PVW-h[^",
@@ -3795,7 +4164,11 @@
 "meaningEn": "~ o'clock (time)",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とき",
+"どき"
+]
 },
 {
 "id": "n5-mQXb>=tTk}",
@@ -3808,7 +4181,10 @@
 "meaningEn": "salt",
 "meaningRu": "соль; солёность; засол",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"えん"
+]
 },
 {
 "id": "n5-g2(en9wt=#",
@@ -3899,7 +4275,14 @@
 "meaningEn": "under, below, beneath",
 "meaningRu": "внизу; под (чем-л.); снизу; из-под (чего-л.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もと",
+"げ",
+"しも",
+"か",
+"さがる"
+]
 },
 {
 "id": "n5-d9Ei.i(]l3",
@@ -3912,7 +4295,11 @@
 "meaningEn": "seven",
 "meaningRu": "семь",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"なな",
+"チー"
+]
 },
 {
 "id": "n5-hbG&tzjk([",
@@ -4096,7 +4483,12 @@
 "meaningEn": "ten",
 "meaningRu": "десять; десятилетний возраст; десяток",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とお",
+"と",
+"シー"
+]
 },
 {
 "id": "n5-GjJjAMMc<N",
@@ -4109,7 +4501,14 @@
 "meaningEn": "during, while",
 "meaningRu": "весь",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"なか",
+"うち",
+"ちゅう",
+"ぢゅう",
+"チュン"
+]
 },
 {
 "id": "n5-B5/n=cEC&j",
@@ -4161,7 +4560,11 @@
 "meaningEn": "be good at, skillful",
 "meaningRu": "умелый, искусный; хорошо уметь (делать что-л.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"うわて",
+"かみて"
+]
 },
 {
 "id": "n5-rzxPYrs,=L",
@@ -4174,7 +4577,11 @@
 "meaningEn": "strong, solid, durable",
 "meaningRu": "здоровый; поздороветь; выздороветь; крепкий, прочный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じょうふ",
+"ますらお"
+]
 },
 {
 "id": "n5-Cx=6Q3yGAf",
@@ -4200,7 +4607,10 @@
 "meaningEn": "cafeteria, dining hall",
 "meaningRu": "столовая; буфет (на ж.-д. станции, в театре и т. п.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じきどう"
+]
 },
 {
 "id": "n5-jmoS>4h`&Q",
@@ -4226,7 +4636,11 @@
 "meaningEn": "white",
 "meaningRu": "белое; белые (напр. о команде); белый камешек (при игре в го); невиновность",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しら",
+"はく"
+]
 },
 {
 "id": "n5-yL-#%FMe~@",
@@ -4252,7 +4666,12 @@
 "meaningEn": "counter for people",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"と",
+"ひと",
+"にん"
+]
 },
 {
 "id": "n5-u)<uacY_Qa",
@@ -4317,7 +4736,10 @@
 "meaningEn": "liking, fondness, love",
 "meaningRu": "любовь; склонность; любимый, излюбленный, нравящийся; любить (кого-что-л.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ずき"
+]
 },
 {
 "id": "n5-D/A*oT1;-^",
@@ -4499,7 +4921,12 @@
 "meaningEn": "(one's) height, stature",
 "meaningRu": "рост",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"せ",
+"そびら",
+"せな"
+]
 },
 {
 "id": "n5-c2wTXo?)*o",
@@ -4590,7 +5017,10 @@
 "meaningEn": "thousand",
 "meaningRu": "(уст.) тысяча; тысяча",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ち"
+]
 },
 {
 "id": "n5-RcD!zS6[>I",
@@ -4629,7 +5059,13 @@
 "meaningEn": "teacher, professor; master; doctor",
 "meaningRu": "учитель, преподаватель; работать учителем; (почтительное обращение (к преподавателю, врачу и т. п.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"シーサン",
+"せんじょう",
+"せんしょう",
+"ぜんじょう"
+]
 },
 {
 "id": "n5-vQ&mbAJqN7",
@@ -4683,7 +5119,10 @@
 "meaningEn": "cleaning, sweeping",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"そうじ"
+]
 },
 {
 "id": "n5-C/Lx0#`!+J",
@@ -4750,7 +5189,12 @@
 "meaningEn": "outside, exterior",
 "meaningRu": "снаружи; во вне; на дворе, на улице, на свежем воздухе",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ほか",
+"よそ",
+"がい"
+]
 },
 {
 "id": "n5-C2OIF=[)E_",
@@ -4789,7 +5233,12 @@
 "meaningEn": "sky",
 "meaningRu": "наизусть, на память; небо, небеса; воздух; (обр.) погода",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"から",
+"うろ",
+"くう"
+]
 },
 {
 "id": "n5-t%n)3@@XX+",
@@ -4841,7 +5290,11 @@
 "meaningEn": "counter for vehicles; machines",
 "meaningRu": "(в геогр. названиях) плато, возвышенность; уровень (цен); (обозначает десятилетие (о возрасте):); (счётный суф. для автомашин, повозок и т. п., для приёмников и др.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"うてな",
+"たい"
+]
 },
 {
 "id": "n5-kHyc<WfmUQ",
@@ -4880,7 +5333,11 @@
 "meaningEn": "It's ok (all right); No need to worry; Everything is under control",
 "meaningRu": "[всё] в порядке; ничего, сойдёт; будьте спокойны; наверняка",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"だいじょぶ",
+"だいじょうふ"
+]
 },
 {
 "id": "n5-AZ,CM~A,0E",
@@ -4906,7 +5363,10 @@
 "meaningEn": "important",
 "meaningRu": "важный; серьёзный; ценный; дорожить (чем-л.), ценить (что-л.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おおぎり"
+]
 },
 {
 "id": "n5-bbB25MOf:$",
@@ -4919,7 +5379,10 @@
 "meaningEn": "kitchen",
 "meaningRu": "кухня",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"だいどこ"
+]
 },
 {
 "id": "n5-NIbD<|-[1y",
@@ -4971,7 +5434,10 @@
 "meaningEn": "many, much",
 "meaningRu": "много; довольно, достаточно, хватит",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"だくさん"
+]
 },
 {
 "id": "n5-k8!n/<-@<9",
@@ -5140,7 +5606,12 @@
 "meaningEn": "egg",
 "meaningRu": "яйцо; икра; (перен. сущ.) начинающий",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かい",
+"かいご",
+"らん"
+]
 },
 {
 "id": "n5-gDqm6J+#/O",
@@ -5153,7 +5624,10 @@
 "meaningEn": "who",
 "meaningRu": "кто; чей",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"だあれ"
+]
 },
 {
 "id": "n5-K{JPl*mB/&",
@@ -5192,7 +5666,10 @@
 "meaningEn": "gradually, by degrees",
 "meaningRu": "постепенно; лестница; ступени; уступы, терраса",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぎざぎざ"
+]
 },
 {
 "id": "n5-LNu9:vy!G1",
@@ -5244,7 +5721,10 @@
 "meaningEn": "to be different; to differ; wrong",
 "meaningRu": "быть другим; различаться (в чём-л., по чему-л.); отличаться от (чего-л.); не соответствовать, противоречить (чему-л.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"たがう"
+]
 },
 {
 "id": "n5-y)Y*_^+)&<",
@@ -5296,7 +5776,12 @@
 "meaningEn": "(my) father",
 "meaningRu": "отец; отцовский",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"てて",
+"ちゃん",
+"かぞ"
+]
 },
 {
 "id": "n5-h<Se0W>cwB",
@@ -5335,7 +5820,14 @@
 "meaningEn": "during, while ~ing",
 "meaningRu": "(кн.); центр, середина; среднее; умеренность, золотая середина",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"なか",
+"うち",
+"じゅう",
+"ぢゅう",
+"チュン"
+]
 },
 {
 "id": "n5-K@fxH}$AC8",
@@ -5374,7 +5866,14 @@
 "meaningEn": "one day; first day of the month",
 "meaningRu": "первое [число]; первый день месяца; новолуние; первая декада лунного месяца",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いちにち",
+"いちじつ",
+"つきたち",
+"ひとひ",
+"いっぴ"
+]
 },
 {
 "id": "n5-B(Ve/L8[z5",
@@ -5413,7 +5912,10 @@
 "meaningEn": "next",
 "meaningRu": "следующий; затем; [вслед] за (кем-чем-л.); после (кого-чего-л.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じ"
+]
 },
 {
 "id": "n5-hc-pfPX>PQ",
@@ -5426,7 +5928,10 @@
 "meaningEn": "to arrive at, to reach",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"はく"
+]
 },
 {
 "id": "n5-G!9kEn9Y>c",
@@ -5504,7 +6009,10 @@
 "meaningEn": "cold (things, people)",
 "meaningRu": "холодный, прохладный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"つべたい"
+]
 },
 {
 "id": "n5-d[wde~o@q(",
@@ -5517,7 +6025,10 @@
 "meaningEn": "strong, powerful",
 "meaningRu": "сильный; могучий; сильный, интенсивный; крепкий",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こわい"
+]
 },
 {
 "id": "n5-CAHcCP96BY",
@@ -5764,7 +6275,10 @@
 "meaningEn": "door (Japanese style)",
 "meaningRu": "дверь; ставня",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こ"
+]
 },
 {
 "id": "n5-K9|0UgYaJ_",
@@ -5777,7 +6291,10 @@
 "meaningEn": "counter for occurrences; ~ degree; ~ point",
 "meaningRu": "(в сочет. с числ.); раз; градус; диоптрия",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"たび"
+]
 },
 {
 "id": "n5-l[rk}4@PVD",
@@ -5881,7 +6398,13 @@
 "meaningEn": "ten (~)",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じゅう",
+"とお",
+"と",
+"シー"
+]
 },
 {
 "id": "n5-Jl9yYXnyJ<",
@@ -5920,7 +6443,11 @@
 "meaningEn": "at the time of ~",
 "meaningRu": "время; во время (чего-л.); (ист.) час ((по старому, до 1867 г., делению суток на 12 частей; т. е. равняется нынешним двум часам",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じ",
+"どき"
+]
 },
 {
 "id": "n5-s+W64X?THZ",
@@ -5972,7 +6499,12 @@
 "meaningEn": "place",
 "meaningRu": "(служебное слово); момент (определённый); (связ.:); (между глаголом и сущ. подчиняет гл. как определение, часто придавая ему значение страд. залога:)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とこ",
+"しょ",
+"じょ"
+]
 },
 {
 "id": "n5-N=hcG9wG3;",
@@ -5985,7 +6517,11 @@
 "meaningEn": "year, age",
 "meaningRu": "год; года, лета, возраст; возраст; годы",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ねん",
+"とせ"
+]
 },
 {
 "id": "n5-mp0X0~7Y`^",
@@ -6102,7 +6638,11 @@
 "meaningEn": "to come to a halt",
 "meaningRu": "останавливаться; оставаться там же; прекращаться; быть преграждённым",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とどまる",
+"やまる"
+]
 },
 {
 "id": "n5-E)w$/p&I#O",
@@ -6154,7 +6694,10 @@
 "meaningEn": "chicken meat",
 "meaningRu": "куриное мясо; (кн.) птичье мясо; курятина; куриное мясо, курятина",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けいにく"
+]
 },
 {
 "id": "n5-bLpD3ABv2g",
@@ -6245,7 +6788,14 @@
 "meaningEn": "inside, middle, among",
 "meaningRu": "в, внутри; среди, из [числа], между; в середине, в центре; вторая декада",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"うち",
+"ちゅう",
+"じゅう",
+"ぢゅう",
+"チュン"
+]
 },
 {
 "id": "n5-EHO`14{d-(",
@@ -6310,7 +6860,11 @@
 "meaningEn": "summer",
 "meaningRu": "1. лето; летний; 2. летом",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"か",
+"げ"
+]
 },
 {
 "id": "n5-D=cA)b0@~(",
@@ -6454,7 +7008,10 @@
 "meaningEn": "what sort of ~",
 "meaningRu": "что?",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"なに"
+]
 },
 {
 "id": "n5-uzD!:&B)8|",
@@ -6467,7 +7024,14 @@
 "meaningEn": "two",
 "meaningRu": "два; (муз.) ре",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ふた",
+"ふ",
+"ふう",
+"アル",
+"リャン"
+]
 },
 {
 "id": "n5-cIb<bg#^)L",
@@ -6493,7 +7057,10 @@
 "meaningEn": "meat",
 "meaningRu": "мясо; плоть; плотский; чувственный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しし"
+]
 },
 {
 "id": "n5-D!YA^58RBg",
@@ -6506,7 +7073,11 @@
 "meaningEn": "west",
 "meaningRu": "Ниси; запад; западный; на западе, в западной части",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"せい",
+"シャー"
+]
 },
 {
 "id": "n5-DbJ@Azg05L",
@@ -6519,7 +7090,13 @@
 "meaningEn": "~ day of the month, for ~ days",
 "meaningRu": "день; число (месяца)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ひ",
+"か",
+"んち",
+"ち"
+]
 },
 {
 "id": "n5-XSi31p{-G",
@@ -6584,7 +7161,12 @@
 "meaningEn": "counter for people",
 "meaningRu": "(счётный суф. для людей)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じん",
+"と",
+"ひと"
+]
 },
 {
 "id": "n5-cM_g)oAQIs",
@@ -6610,7 +7192,10 @@
 "meaningEn": "lukewarm",
 "meaningRu": "холодный (о чём-л. недостаточно горячем, напр. о пище, о ванне); слабый (об огне); тепловатый (о том, что должно быть холодным)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぬくい"
+]
 },
 {
 "id": "n5-AQO{m&veen",
@@ -6636,7 +7221,10 @@
 "meaningEn": "cat",
 "meaningRu": "кошка, кот; кошачий; (прост.) кошечка (о гейше); глиняная грелка для ног",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ねこま"
+]
 },
 {
 "id": "n5-PAI>}YTMT!",
@@ -6662,7 +7250,11 @@
 "meaningEn": "~ years",
 "meaningRu": "год; в год; ежегодно; срок обучения (службы)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とし",
+"とせ"
+]
 },
 {
 "id": "n5-Go~p$PSFcm",
@@ -6740,7 +7332,11 @@
 "meaningEn": "tooth",
 "meaningRu": "зуб[ы]; беззубый; зубья; зубцы",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"よわい",
+"し"
+]
 },
 {
 "id": "n5-O}o_r|!syk",
@@ -6779,7 +7375,12 @@
 "meaningEn": "counter for cupfuls",
 "meaningRu": "чашка; бокал; рюмка",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さかずき",
+"つき",
+"はた"
+]
 },
 {
 "id": "n5-mAdBNp<Jp$",
@@ -6805,7 +7406,10 @@
 "meaningEn": "to enter, to contain, to hold",
 "meaningRu": "входить; влезать, забираться; попадать (куда-л. о ком-л.); вступать",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いる"
+]
 },
 {
 "id": "n5-jer83m7P=.",
@@ -6857,7 +7461,10 @@
 "meaningEn": "bridge",
 "meaningRu": "мост; (анат.) мозговой (варолиев) мост",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"きょう"
+]
 },
 {
 "id": "n5-vlWz[4OAnE",
@@ -6897,7 +7504,10 @@
 "meaningEn": "beginning, start",
 "meaningRu": "начиная (с кого-л.); во главе (с кем-л.), включая и (кого-л.); начало; начальный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぞめ"
+]
 },
 {
 "id": "n5-FM~Al0*F*3",
@@ -6962,7 +7572,12 @@
 "meaningEn": "20 years old",
 "meaningRu": "двадцатилетний возраст; двадцать лет [от роду]",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"にじゅっさい",
+"にじっさい",
+"はたとせ"
+]
 },
 {
 "id": "n5-fCkP4x.Nco",
@@ -6988,7 +7603,11 @@
 "meaningEn": "eight",
 "meaningRu": "восемь",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"や",
+"パー"
+]
 },
 {
 "id": "n5-mmn=3%}>}J",
@@ -7040,7 +7659,10 @@
 "meaningEn": "talk (chat), story",
 "meaningRu": "сказка; эстрадный рассказ; разговор, беседа; разговаривать",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"わ"
+]
 },
 {
 "id": "n5-d]>`2&`x#1",
@@ -7066,7 +7688,11 @@
 "meaningEn": "(my) mother",
 "meaningRu": "мать; материнский",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かか",
+"いろは"
+]
 },
 {
 "id": "n5-J6yYVxGFN*",
@@ -7183,7 +7809,10 @@
 "meaningEn": "~st; ~th best",
 "meaningRu": "(после числ.); номер (по порядку); номер (по размеру и т. п.); номер (программы)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"つがい"
+]
 },
 {
 "id": "n5-FI2Z[9I*9Q",
@@ -7248,7 +7877,10 @@
 "meaningEn": "half",
 "meaningRu": "половина; наполовину; пополам, надвое; делить пополам",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"はんぷん"
+]
 },
 {
 "id": "n5-pI3YEa2,3t",
@@ -7261,7 +7893,12 @@
 "meaningEn": "east",
 "meaningRu": "Xигаси; восток; к востоку от (чего-л.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あずま",
+"トン",
+"とう"
+]
 },
 {
 "id": "n5-ivmKu+!yZ}",
@@ -7274,7 +7911,10 @@
 "meaningEn": "counter for small animals",
 "meaningRu": "= 2 тан = 21,2 м (для измерения тканей).); (счётный суф. для животных); (после числит.:); хики (мера измерения тканей = 21,2 м)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"き"
+]
 },
 {
 "id": "n5-tVVM)ZI7wM",
@@ -7300,7 +7940,10 @@
 "meaningEn": "to play (a string instrument or piano)",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"はじく"
+]
 },
 {
 "id": "n5-BBr{:lP!;x",
@@ -7339,7 +7982,10 @@
 "meaningEn": "left hand side",
 "meaningRu": "левый; находящийся слева; слева, налево; слева",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さ"
+]
 },
 {
 "id": "n5-ya&#4:D}>{",
@@ -7352,7 +7998,12 @@
 "meaningEn": "man, person",
 "meaningRu": "человек, люди; личность, характер; достойный человек; подходящий человек",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じん",
+"と",
+"にん"
+]
 },
 {
 "id": "n5-lMwiFE;gTW",
@@ -7378,7 +8029,11 @@
 "meaningEn": "one month",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いちがつ",
+"いちげつ"
+]
 },
 {
 "id": "n5-rOUMQ8LZ5<",
@@ -7391,7 +8046,10 @@
 "meaningEn": "one person",
 "meaningRu": "[один] человек; один из …; один человек; один [человек]",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いちにん"
+]
 },
 {
 "id": "n5-urDxNZnrq<",
@@ -7404,7 +8062,10 @@
 "meaningEn": "free time, leisure",
 "meaningRu": "(кн.) свободное время; время; [свободное] время, досуг (у кого-л.); (эк.) застой",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いとま"
+]
 },
 {
 "id": "n5-J;(UasY_=O",
@@ -7417,7 +8078,10 @@
 "meaningEn": "hundred",
 "meaningRu": "сто; сотня",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もも"
+]
 },
 {
 "id": "n5-<+#t;D=L-",
@@ -7443,7 +8107,10 @@
 "meaningEn": "illness; sickness",
 "meaningRu": "болезнь, заболевание; (перен.) болезнь, слабость, мания",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"やまいけ"
+]
 },
 {
 "id": "n5-k}y1F@5e8u",
@@ -7573,7 +8240,10 @@
 "meaningEn": "clothes",
 "meaningRu": "одежда (гл. обр. европейская), костюм",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぶく"
+]
 },
 {
 "id": "n5-A@M*oG}Fjm",
@@ -7599,7 +8269,10 @@
 "meaningEn": "pork",
 "meaningRu": "свинина",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とんにく"
+]
 },
 {
 "id": "n5-yRF#3ntAGH",
@@ -7612,7 +8285,10 @@
 "meaningEn": "two people",
 "meaningRu": "два человека; двое, пара",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ににん"
+]
 },
 {
 "id": "n5-dRYcz7jSL;",
@@ -7664,7 +8340,10 @@
 "meaningEn": "to precipitate, to fall (e.g., rain, snow, etc.)",
 "meaningRu": "идти (о дожде, снеге)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"くだる"
+]
 },
 {
 "id": "n5-gH<g@fkLje",
@@ -7690,7 +8369,11 @@
 "meaningEn": "~ minutes",
 "meaningRu": "минута; фун (мера веса = 0,375 грамма); = 10 рин = 0,375 г",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぶ",
+"ぶん"
+]
 },
 {
 "id": "n5-F&}@z14/*V",
@@ -7729,7 +8412,12 @@
 "meaningEn": "unskillful, poor",
 "meaningRu": "неумелый, неискусный, неловкий; незнающий; неспособный; плохой, слабый",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"したて",
+"したで",
+"しもて"
+]
 },
 {
 "id": "n5-mm(#F~5?W7",
@@ -7781,7 +8469,12 @@
 "meaningEn": "area, vicinity",
 "meaningRu": "район; окрестности",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"へ",
+"ほとり",
+"わたり"
+]
 },
 {
 "id": "n5-PpbmxKp]%S",
@@ -7807,7 +8500,10 @@
 "meaningEn": "study",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"べんきょう"
+]
 },
 {
 "id": "n5-NSM1sxi#q3",
@@ -7859,7 +8555,12 @@
 "meaningEn": "other, the rest",
 "meaningRu": "другой; кроме; исключая, за исключением; другое место",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"そと",
+"よそ",
+"がい"
+]
 },
 {
 "id": "n5-PrdL>hhb^[",
@@ -7911,7 +8612,10 @@
 "meaningEn": "thin, slender, fine",
 "meaningRu": "тонкий; узкий",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こまい"
+]
 },
 {
 "id": "n5-o=Cnvf:%>b",
@@ -7950,7 +8654,10 @@
 "meaningEn": "book",
 "meaningRu": "(счётный суф. для предметов цилиндрической формы, напр. для карандашей, пальцев; труб); книга",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もと"
+]
 },
 {
 "id": "n5-Aln2n5Y6m$",
@@ -7963,7 +8670,10 @@
 "meaningEn": "counter for long cylindrical things",
 "meaningRu": "(счётный суф. для предметов цилиндрической формы, напр. для карандашей, пальцев; труб); книга",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もと"
+]
 },
 {
 "id": "n5-LlS7xyP)^9",
@@ -7989,7 +8699,10 @@
 "meaningEn": "real, true",
 "meaningRu": "правда; в самом деле; верный, правильный; действительный, настоящий",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ほんと"
+]
 },
 {
 "id": "n5-eZ7Lx)q}m",
@@ -8002,7 +8715,11 @@
 "meaningEn": "counter for flat things",
 "meaningRu": "(счётный суф. для плоских предметов  листов бумаги, картона, газет, фотоснимков, билетов, тарелок и т. п.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ひら",
+"びら"
+]
 },
 {
 "id": "n5-FY8YY]~jH+",
@@ -8015,7 +8732,10 @@
 "meaningEn": "every morning",
 "meaningRu": "каждое утро",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"まいちょう"
+]
 },
 {
 "id": "n5-x6m6aNH)Wj",
@@ -8095,7 +8815,11 @@
 "meaningEn": "before, in front",
 "meaningRu": "(после числ.) порция; (уст. суф. к именам женщин аристократического происхождения); (суф. со значением такой, как надо при некоторых существительных); впереди, перед",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さき",
+"ぜん"
+]
 },
 {
 "id": "n5-Jh#_2I1KK<",
@@ -8108,7 +8832,11 @@
 "meaningEn": "in front of ~",
 "meaningRu": "(после числ.) порция; (уст. суф. к именам женщин аристократического происхождения); (суф. со значением такой, как надо при некоторых существительных); впереди, перед",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さき",
+"ぜん"
+]
 },
 {
 "id": "n5-fZb*Dqk8+n",
@@ -8173,7 +8901,10 @@
 "meaningEn": "town; city",
 "meaningRu": "город (небольшой); улица; квартал; городок",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ちょう"
+]
 },
 {
 "id": "n5-N6<)T3m*1$",
@@ -8252,7 +8983,11 @@
 "meaningEn": "ten thousand",
 "meaningRu": "десять тысяч; всё; всякий, всевозможный; во всём",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ばん",
+"よろず"
+]
 },
 {
 "id": "n5-pjtI#>[G;I",
@@ -8265,7 +9000,11 @@
 "meaningEn": "fountain pen",
 "meaningRu": "авторучка, вечное перо",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"まんねんぴつ",
+"まんねんふで"
+]
 },
 {
 "id": "n5-f*XbBCL&y-",
@@ -8317,7 +9056,10 @@
 "meaningEn": "water",
 "meaningRu": "вода; холодная вода; водный; водяной",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"すい"
+]
 },
 {
 "id": "n5-w{yPQLxrpZ",
@@ -8330,7 +9072,11 @@
 "meaningEn": "store, shop",
 "meaningRu": "магазин, лавка; фирма; [торговая] контора",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"てん",
+"たな"
+]
 },
 {
 "id": "n5-u/XQDC4A&:",
@@ -8356,7 +9102,12 @@
 "meaningEn": "road, street; way, directions",
 "meaningRu": "дорога, путь; проход; (тех.) траектория; по дороге, дорогой",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"どう",
+"ち",
+"タオ"
+]
 },
 {
 "id": "n5-BQ,4DuKr8>",
@@ -8382,7 +9133,10 @@
 "meaningEn": "three things",
 "meaningRu": "три; три года (о возрасте)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"みつ"
+]
 },
 {
 "id": "n5-d@$Uu~dQl-",
@@ -8421,7 +9175,12 @@
 "meaningEn": "South",
 "meaningRu": "Минами; юг; южный; на юг, к югу",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ナン",
+"みんなみ",
+"なん"
+]
 },
 {
 "id": "n5-c2VG#0omOo",
@@ -8499,7 +9258,10 @@
 "meaningEn": "difficult",
 "meaningRu": "трудный; сложный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"むつかしい"
+]
 },
 {
 "id": "n5-,[k`qyR3)",
@@ -8512,7 +9274,10 @@
 "meaningEn": "six things",
 "meaningRu": "шесть; шесть лет (о возрасте)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"むつ"
+]
 },
 {
 "id": "n5-INP.Ccu#He",
@@ -8525,7 +9290,10 @@
 "meaningEn": "village",
 "meaningRu": "(кн.) деревня; деревня, село",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"そん"
+]
 },
 {
 "id": "n5-dhfW}%pIM+",
@@ -8538,7 +9306,10 @@
 "meaningEn": "eye(s)",
 "meaningRu": "(суф. порядковых числительных); (связ.:); скважина; ячея (сети, сита и т. п.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もく"
+]
 },
 {
 "id": "n5-BPMIO$2k{i",
@@ -8564,7 +9335,10 @@
 "meaningEn": "eye glasses",
 "meaningRu": "очки, пенснэ",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"がんきょう"
+]
 },
 {
 "id": "n5-C9[8>(KXKL",
@@ -8642,7 +9416,11 @@
 "meaningEn": "thing (concrete object)",
 "meaningRu": "вещь, предмет; нечто; то, что…; принадлежать (кому-л.)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もん",
+"ぶつ"
+]
 },
 {
 "id": "n5-H&[yCKRvgq",
@@ -8655,7 +9433,11 @@
 "meaningEn": "gate",
 "meaningRu": "ворота; научная школа; школа (научное направление) (какого-л.) учёного; раздел, разряд",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"と",
+"かど"
+]
 },
 {
 "id": "n5-Eh6&Bnk+Z%",
@@ -8681,7 +9463,10 @@
 "meaningEn": "~ shop",
 "meaningRu": "дом",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おく"
+]
 },
 {
 "id": "n5-C[.TX0anRy",
@@ -8772,7 +9557,10 @@
 "meaningEn": "eight things",
 "meaningRu": "восемь",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"やつ"
+]
 },
 {
 "id": "n5-FM#``XMUDZ",
@@ -8785,7 +9573,12 @@
 "meaningEn": "mountain",
 "meaningRu": "спекуляция; риск; гора; горный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さん",
+"ざん",
+"むれ"
+]
 },
 {
 "id": "n5-ee,Y5GOGX?",
@@ -8824,7 +9617,10 @@
 "meaningEn": "dinner, supper, evening meal",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ゆうめし"
+]
 },
 {
 "id": "n5-E9^vm]j#7*",
@@ -8850,7 +9646,11 @@
 "meaningEn": "last night",
 "meaningRu": "вчера вечером; вчера ночью",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ゆんべ",
+"さくや"
+]
 },
 {
 "id": "n5-cV2lu-%dm7",
@@ -8967,7 +9767,10 @@
 "meaningEn": "four things",
 "meaningRu": "четыре; четыре года (о возрасте)",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"よつ"
+]
 },
 {
 "id": "n5-zV4mur-%tO",
@@ -9006,7 +9809,11 @@
 "meaningEn": "evening, night",
 "meaningRu": "1. ночь; вечер; 2. ночью; ночь",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"よ",
+"や"
+]
 },
 {
 "id": "n5-x)3Ur1<az7",
@@ -9123,7 +9930,10 @@
 "meaningEn": "parents (lit., both parents)",
 "meaningRu": "родители",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ふたおや"
+]
 },
 {
 "id": "n5-G!~TK}MKdj",
@@ -9162,7 +9972,10 @@
 "meaningEn": "zero, nought",
 "meaningRu": "ноль",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ゼロ"
+]
 },
 {
 "id": "n5-j*=Z=Hk4*w",
@@ -9214,7 +10027,10 @@
 "meaningEn": "(to) practice",
 "meaningRu": "",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"れんしゅう"
+]
 },
 {
 "id": "n5-AsH$#BLZ{M",
@@ -9240,7 +10056,14 @@
 "meaningEn": "six",
 "meaningRu": "шесть",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"む",
+"むう",
+"リュー",
+"リィウ",
+"リウ"
+]
 },
 {
 "id": "n5-x|nJIKNm*T",
@@ -9305,7 +10128,24 @@
 "meaningEn": "I, myself",
 "meaningRu": "мой",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あたし",
+"あたくし",
+"わらわ",
+"わし",
+"あっし",
+"わっし",
+"わい",
+"わたい",
+"し",
+"わたくし",
+"わっち",
+"わて",
+"あたい",
+"あて",
+"わちき"
+]
 },
 {
 "id": "n5-m!I5:hHt<W",
@@ -9318,7 +10158,24 @@
 "meaningEn": "I (formal), myself, private affairs",
 "meaningRu": "мой; частный; личный",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"わたし",
+"あたし",
+"あたくし",
+"わらわ",
+"わし",
+"あっし",
+"わっし",
+"わい",
+"わたい",
+"し",
+"わっち",
+"わて",
+"あたい",
+"あて",
+"わちき"
+]
 },
 {
 "id": "n5-KvDHRUZ*r&",
@@ -9357,7 +10214,10 @@
 "meaningEn": "bad, sinful; inferior",
 "meaningRu": "плохой, скверный, нехороший, худой, дурной; вредный; (тк. как сказ.) виноват, неправ",
 "level": "N5",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"にくい"
+]
 },
 {
 "id": "n4-MD)?c2/f%j",
@@ -9606,7 +10466,11 @@
 "meaningEn": "month",
 "meaningRu": "луна, месяц; месяц (календарный); в месяц; за месяц",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"げつ",
+"がつ"
+]
 },
 {
 "id": "n4-yVVu7>5}8_",
@@ -9632,7 +10496,10 @@
 "meaningEn": "~ meeting",
 "meaningRu": "собрание; заседание; съезд; общество, ассоциация",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"え"
+]
 },
 {
 "id": "n4-i(<6VU5W9O",
@@ -9671,7 +10538,12 @@
 "meaningEn": "I (used by men towards those of equal or lower status)",
 "meaningRu": "я (мужчина о себе)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しもべ",
+"やつがれ",
+"やつこらま"
+]
 },
 {
 "id": "n4-t=>{J>bIy^",
@@ -9710,7 +10582,10 @@
 "meaningEn": "to get angry; to scold angrily",
 "meaningRu": "сердиться, злиться; горячиться",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いかる"
+]
 },
 {
 "id": "n4-t^jDr`iefA",
@@ -9749,7 +10624,10 @@
 "meaningEn": "exercise",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"うんどう"
+]
 },
 {
 "id": "n4-i[hf?*~a)V",
@@ -9788,7 +10666,10 @@
 "meaningEn": "surface; front; outside",
 "meaningRu": "лицевая (правая, верхняя, наружная, внешняя) сторона; поверхность; внешность, наружность; фасад",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ひょう"
+]
 },
 {
 "id": "n4-cCEA>;7p%n",
@@ -9840,7 +10721,10 @@
 "meaningEn": "worry, concern",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しんぱい"
+]
 },
 {
 "id": "n4-pvVM*k}K*D",
@@ -9853,7 +10737,10 @@
 "meaningEn": "distinction, different",
 "meaningRu": "различие, разница; другой; особый, отдельный; особо, отдельно",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"わけ"
+]
 },
 {
 "id": "n4-Ih.~ep.W8C",
@@ -9931,7 +10818,12 @@
 "meaningEn": "spirit, mood",
 "meaningRu": "воздух; пар; газ; дыхание",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"げ",
+"ぎ",
+"け"
+]
 },
 {
 "id": "n4-OXHWkwV:?8",
@@ -10139,7 +11031,10 @@
 "meaningEn": "mark, score, grade; point, dot",
 "meaningRu": "точка (в частности, в иероглифах); запятая; отметка; балл",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ちょぼ"
+]
 },
 {
 "id": "n4-x}#WG:x<B%",
@@ -10217,7 +11112,11 @@
 "meaningEn": "he, boyfriend",
 "meaningRu": "он; его",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あれ",
+"かの"
+]
 },
 {
 "id": "n4-q4xt(yor`^",
@@ -10256,7 +11155,10 @@
 "meaningEn": "important, valuable, serious matter",
 "meaningRu": "большое дело, великая вещь; серьёзное (важное) дело; важный, серьёзный; принимать серьёзный характер, становиться серьёзным (о чём-л.)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おおごと"
+]
 },
 {
 "id": "n4-ea]7XukKd^",
@@ -10334,7 +11236,13 @@
 "meaningEn": "sun, sunshine, day",
 "meaningRu": "день; солнце",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"にち",
+"か",
+"んち",
+"ち"
+]
 },
 {
 "id": "n4-KbFf,NH{5y",
@@ -10347,7 +11255,10 @@
 "meaningEn": "counter for houses",
 "meaningRu": "(счётный суф. для зданий)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"のき"
+]
 },
 {
 "id": "n4-wr0#d-auwR",
@@ -10386,7 +11297,10 @@
 "meaningEn": "to exceed, to go beyond",
 "meaningRu": "(после 2-й основы гл. и корня прил. указывает на чрезмерность действия или качества:); (перех. гл.) проходить мимо (чего-л.), миновать (что-л.); (неперех. гл.) проходить; (неперех. гл.) превышать, превосходить",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"よぎる"
+]
 },
 {
 "id": "n4-xai}>:G-4a",
@@ -10414,7 +11328,10 @@
 "meaningEn": "leaf",
 "meaningRu": "листья, листва; хвоя",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"よう"
+]
 },
 {
 "id": "n4-ty_M]/QA_N",
@@ -10453,7 +11370,10 @@
 "meaningEn": "earthquake",
 "meaningRu": "землетрясение; подземные толчки",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ない"
+]
 },
 {
 "id": "n4-Fz>2(<Q3D%",
@@ -10479,7 +11399,11 @@
 "meaningEn": "to end, to stop",
 "meaningRu": "прекращать; переставать; бросать; отказываться",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とめる",
+"とどめる"
+]
 },
 {
 "id": "n4-Wl!XdU*F<",
@@ -10518,7 +11442,10 @@
 "meaningEn": "hard; rigorous; strict",
 "meaningRu": "строгий; суровый",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いかめしい"
+]
 },
 {
 "id": "n4-y6e9BNnN(6",
@@ -10557,7 +11484,11 @@
 "meaningEn": "moon",
 "meaningRu": "луна, месяц; месяц (календарный); в месяц; за месяц",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"げつ",
+"がつ"
+]
 },
 {
 "id": "n4-tNV0})jEsh",
@@ -10765,7 +11696,10 @@
 "meaningEn": "to bite, to chew",
 "meaningRu": "жевать; кусать; грызть; (тех.) быть (находиться) в зацеплении, зацепляться",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しがむ"
+]
 },
 {
 "id": "n4-s09]7w9[]D",
@@ -10830,7 +11764,10 @@
 "meaningEn": "a parent",
 "meaningRu": "родители; отец [и мать]; родительский; (перен.) создатель (чего-л.)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しん"
+]
 },
 {
 "id": "n4-q*Vh;RO@9L",
@@ -10934,7 +11871,10 @@
 "meaningEn": "attendance",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しゅっせき"
+]
 },
 {
 "id": "n4-jmL@^X(3xD",
@@ -10947,7 +11887,15 @@
 "meaningEn": "person who is specialized in ~",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いえ",
+"うち",
+"け",
+"や",
+"んち",
+"ち"
+]
 },
 {
 "id": "n4-c)r?fC@d`X",
@@ -10986,7 +11934,10 @@
 "meaningEn": "~ storied, separate housing",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"たて"
+]
 },
 {
 "id": "n4-esu`;_q%~}",
@@ -11077,7 +12028,10 @@
 "meaningEn": "to open; to hold (an event)",
 "meaningRu": "(неперех. гл.); открываться, отворяться; расцветать (о цветах); увеличиваться (о расстоянии)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あく"
+]
 },
 {
 "id": "n4-olt^H[(k%k",
@@ -11129,7 +12083,11 @@
 "meaningEn": "tatami mat (Japanese straw mat)",
 "meaningRu": "татами (соломенный мат стандартного размера, несколько больше 1,5 кв. м, очень плотный, служит для настилки полов)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じょう",
+"たとう"
+]
 },
 {
 "id": "n4-y#[3yo1.4|",
@@ -11194,7 +12152,10 @@
 "meaningEn": "to wrap, to cover",
 "meaningRu": "завёртывать; обёртывать; заворачивать; покрывать (чем-л",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"くるむ"
+]
 },
 {
 "id": "n4-N|K[$y_r^[",
@@ -11272,7 +12233,10 @@
 "meaningEn": "doll, figure",
 "meaningRu": "кукла",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ひとがた"
+]
 },
 {
 "id": "n4-Rh@8N~e0eQ",
@@ -11311,7 +12275,11 @@
 "meaningEn": "to stop (something)",
 "meaningRu": "останавливать (прекращать движение); останавливать, задерживать, прекращать; выключать (газ, свет, радио и т. п.); закреплять",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"やめる",
+"とどめる"
+]
 },
 {
 "id": "n4-e$Mth*I+Cg",
@@ -11415,7 +12383,10 @@
 "meaningEn": "breakdown",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こしょう"
+]
 },
 {
 "id": "n4-t<Fy!4ZXqc",
@@ -11428,7 +12399,11 @@
 "meaningEn": "strength, power",
 "meaningRu": "[физическая] сила; мощь; быть сильным (мощным); сила, энергия",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"りき",
+"りょく"
+]
 },
 {
 "id": "n4-d#N;{6r~iD",
@@ -11493,7 +12468,10 @@
 "meaningEn": "star",
 "meaningRu": "звезда; звёздный; пятно, пятнышко; отметка, звёздочка",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"せい"
+]
 },
 {
 "id": "n4-qV-2<HJ$$5",
@@ -11506,7 +12484,11 @@
 "meaningEn": "case, situation",
 "meaningRu": "обстоятельства, случай, ситуация; в случае (чего-л.); [в случае] если…; (в конце предложения) не время, не место (что-л. делать)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ばやい",
+"ばわい"
+]
 },
 {
 "id": "n4-Qf-Nk|9F8D",
@@ -11584,7 +12566,10 @@
 "meaningEn": "prepare",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じゅんび"
+]
 },
 {
 "id": "n4-e<Tae_jQo4",
@@ -11766,7 +12751,13 @@
 "meaningEn": "husband",
 "meaningRu": "муж, супруг",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"お",
+"そ",
+"つま",
+"ふ"
+]
 },
 {
 "id": "n4-C3Z1{X<H,4",
@@ -11896,7 +12887,12 @@
 "meaningEn": "guest, customer",
 "meaningRu": "гость; посетитель, визитёр; (перен. связ.) приём гостей; приглашать (принимать) гостей, устраивать приём",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かく",
+"まろうど",
+"まれびと"
+]
 },
 {
 "id": "n4-hUjfJU~9){",
@@ -11961,7 +12957,11 @@
 "meaningEn": "thing(s), matter(s), fact",
 "meaningRu": "(инфикс в значении) он же, иначе [называемый]; дело, обстоятельство; происшествие, инцидент; неприятность",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じ",
+"ごと"
+]
 },
 {
 "id": "n4-q0h/etzyxE",
@@ -12065,7 +13065,10 @@
 "meaningEn": "wall",
 "meaningRu": "стена, стенка",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"へき"
+]
 },
 {
 "id": "n4-z3&2cN)6^e",
@@ -12078,7 +13081,10 @@
 "meaningEn": "once, one time",
 "meaningRu": "[один] раз; однажды, как-то раз; разом, одновременно; за один раз",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ひとたび"
+]
 },
 {
 "id": "n4-IzFCHK5nu1",
@@ -12208,7 +13214,10 @@
 "meaningEn": "fever, temperature",
 "meaningRu": "(физ.) тепло; тепловой, термический; повышенная температура (тела), жар; иметь повышенную температуру (жар)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ねち"
+]
 },
 {
 "id": "n4-n=i-:`LzjX",
@@ -12273,7 +13282,10 @@
 "meaningEn": "baby",
 "meaningRu": "ребёнок",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あかんぼ"
+]
 },
 {
 "id": "n4-O9;m#]XEB2",
@@ -12325,7 +13337,10 @@
 "meaningEn": "encyclopedia, reference book",
 "meaningRu": "фонетический словарь",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ことばてん"
+]
 },
 {
 "id": "n4-INR^BBo=#J",
@@ -12429,7 +13444,13 @@
 "meaningEn": "grandmother",
 "meaningRu": "бабушка",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ばば",
+"おおば",
+"おば",
+"うば"
+]
 },
 {
 "id": "n4-qw3.O}/lOC",
@@ -12507,7 +13528,10 @@
 "meaningEn": "within, inside",
 "meaningRu": "внутри; изнутри; пока; в течение (чего-л.)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ない"
+]
 },
 {
 "id": "n4-L/njBN,iH6",
@@ -12611,7 +13635,10 @@
 "meaningEn": "heart, mind",
 "meaningRu": "душа; сердце; основная идея (сокровенный смысл) (чего-л.) заключается в…; с сердцем, человечный, отзывчивый",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しん"
+]
 },
 {
 "id": "n4-B+=k~owmr!",
@@ -12663,7 +13690,10 @@
 "meaningEn": "greet(ing)",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あいさつ"
+]
 },
 {
 "id": "n4-Cd#u9/v:Pu",
@@ -12676,7 +13706,10 @@
 "meaningEn": "scenery, landscape",
 "meaningRu": "вид, пейзаж",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けいしょく"
+]
 },
 {
 "id": "n4-v&7%T>e{{z",
@@ -12793,7 +13826,11 @@
 "meaningEn": "stone",
 "meaningRu": "камень; драгоценный камень",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こく",
+"せき"
+]
 },
 {
 "id": "n4-O?8pX)Ooz*",
@@ -12845,7 +13882,10 @@
 "meaningEn": "to paint, to plaster",
 "meaningRu": "намазывать (что-л.), смазывать, обмазывать (чем-л.); красить; штукатурить",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"まぶる"
+]
 },
 {
 "id": "n4-Gb,y/-3SAS",
@@ -12949,7 +13989,13 @@
 "meaningEn": "shape",
 "meaningRu": "форма; фигура; форма, вид; образ",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かた",
+"がた",
+"なり",
+"けい"
+]
 },
 {
 "id": "n4-r!zv#R0ur*",
@@ -12962,7 +14008,10 @@
 "meaningEn": "driving",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"うんてん"
+]
 },
 {
 "id": "n4-nV=]]BK.9=",
@@ -13053,7 +14102,10 @@
 "meaningEn": "lonely, lonesome",
 "meaningRu": "одинокий; унылый, грустный; заброшенный, пустынный; одинокий, глухой",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さみしい"
+]
 },
 {
 "id": "n4-gjC}:7>!AJ",
@@ -13066,7 +14118,10 @@
 "meaningEn": "fire",
 "meaningRu": "огонь, пламя; пожар; свет",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"か"
+]
 },
 {
 "id": "n4-r6b~+z#uh_",
@@ -13131,7 +14186,10 @@
 "meaningEn": "information, guidance",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あんない"
+]
 },
 {
 "id": "n4-D<g$_r(YBs",
@@ -13222,7 +14280,10 @@
 "meaningEn": "invitation",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しょうたい"
+]
 },
 {
 "id": "n4-v%J5x[E:;(",
@@ -13274,7 +14335,10 @@
 "meaningEn": "to advance, to proceed",
 "meaningRu": "двигаться вперёд, продвигаться; идти вперёд, развиваться, прогрессировать; делать успехи; продвигаться (напр. по службе)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"すさむ"
+]
 },
 {
 "id": "n4-iCe:{Xn-6L",
@@ -13365,7 +14429,11 @@
 "meaningEn": "diligent, serious",
 "meaningRu": "серьёзный; честный, порядочный; добросовестный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しんめんもく",
+"しんめんぼく"
+]
 },
 {
 "id": "n4-k(j]!OR1gM",
@@ -13545,7 +14613,10 @@
 "meaningEn": "everyone",
 "meaningRu": "все; всё; все (всё) вместе; всего",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"みんな"
+]
 },
 {
 "id": "n4-B]?q9zUNzO",
@@ -13558,7 +14629,10 @@
 "meaningEn": "flavor, taste",
 "meaningRu": "вкус; иметь вкус (чего-л.); прелесть (чего-л.)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"み"
+]
 },
 {
 "id": "n4-Qgx/]mMiIj",
@@ -13688,7 +14762,10 @@
 "meaningEn": "restraint, reserve, hesitate",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"えんりょ"
+]
 },
 {
 "id": "n4-Iq_q:mI=}n",
@@ -13766,7 +14843,13 @@
 "meaningEn": "grandfather",
 "meaningRu": "дед, дедушка",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じじ",
+"じい",
+"おおじ",
+"おじ"
+]
 },
 {
 "id": "n4-sHl5)cnUcM",
@@ -13779,7 +14862,10 @@
 "meaningEn": "harbor, port",
 "meaningRu": "Минато (бывш. р-ны Адзабу, Сиба и Акасака).); Минато; порт, гавань",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こう"
+]
 },
 {
 "id": "n4-rSce1JPbkI",
@@ -13818,7 +14904,10 @@
 "meaningEn": "entry to school or university",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"にゅうがく"
+]
 },
 {
 "id": "n4-Ef_Twp5ERS",
@@ -13922,7 +15011,10 @@
 "meaningEn": "they (usually male)",
 "meaningRu": "они (преимущественно о мужчинах); они; их",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あれら"
+]
 },
 {
 "id": "n4-w&/o{@M=$:",
@@ -13974,7 +15066,10 @@
 "meaningEn": "reason",
 "meaningRu": "причина, основание; повод; предлог; имеющий основания, оправданный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"わけ"
+]
 },
 {
 "id": "n4-pm+O;C4U:>",
@@ -13987,7 +15082,11 @@
 "meaningEn": "production; to produce",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"せいさん",
+"せいざん"
+]
 },
 {
 "id": "n4-A(ZdyF5k,T",
@@ -14000,7 +15099,10 @@
 "meaningEn": "kimono; Japanese traditional dress",
 "meaningRu": "одежда; кимоно",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"きるもの"
+]
 },
 {
 "id": "n4-Cf`[JaXL7u",
@@ -14065,7 +15167,10 @@
 "meaningEn": "to hit, to strike",
 "meaningRu": "бить, ударять; хлопать; стучать; бить (о часах)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぶつ"
+]
 },
 {
 "id": "n4-K%g**4JE#C",
@@ -14104,7 +15209,10 @@
 "meaningEn": "daytime, during the day",
 "meaningRu": "1. дневное время; дневной; 2. днём",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ちゅうかん"
+]
 },
 {
 "id": "n4-HW9*4`esHu",
@@ -14130,7 +15238,10 @@
 "meaningEn": "woman",
 "meaningRu": "(кн.) женщины, женский пол; женский пол; женщины; женственность",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"にょしょう"
+]
 },
 {
 "id": "n4-t,HSQDh#2",
@@ -14143,7 +15254,12 @@
 "meaningEn": "uncooked rice",
 "meaningRu": "рис (в зерне)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"メートル",
+"べい",
+"よね"
+]
 },
 {
 "id": "n4-c]>yivA`ny",
@@ -14182,7 +15298,10 @@
 "meaningEn": "corner",
 "meaningRu": "угол (внутренний)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"すま"
+]
 },
 {
 "id": "n4-Lmfy{2F]$A",
@@ -14234,7 +15353,11 @@
 "meaningEn": "throat",
 "meaningRu": "горло; глотка; голос; корешок, место сшивки книги",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こん",
+"こう"
+]
 },
 {
 "id": "n4-e2RD]Myt9A",
@@ -14286,7 +15409,10 @@
 "meaningEn": "inconvenience",
 "meaningRu": "неудобство",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ふびん"
+]
 },
 {
 "id": "n4-0ihaC]*Q^",
@@ -14325,7 +15451,10 @@
 "meaningEn": "hair, fur",
 "meaningRu": "волос; волосы; покрытый волосами, волосатый; (бот.) ворсистый",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もう"
+]
 },
 {
 "id": "n4-M6<?LBefmj",
@@ -14507,7 +15636,14 @@
 "meaningEn": "child",
 "meaningRu": "ребёнок, дитя; детёныш; отпрыск, потомство",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ね",
+"み",
+"し",
+"す",
+"こう"
+]
 },
 {
 "id": "n4-d,.x::f0>g",
@@ -14572,7 +15708,10 @@
 "meaningEn": "to open, to become empty (vacant)",
 "meaningRu": "открываться, раскрываться; открываться (о начале чего-л.); быть пустым; быть свободным (о месте)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"すく"
+]
 },
 {
 "id": "n4-s2fE.u9}xk",
@@ -14585,7 +15724,10 @@
 "meaningEn": "plan, project, schedule",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けいかく"
+]
 },
 {
 "id": "n4-QBI<)8t#SN",
@@ -14598,7 +15740,10 @@
 "meaningEn": "~ Street, ~ Avenue",
 "meaningRu": "дорога; улица; проезд, проход; уличное движение",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"どおり"
+]
 },
 {
 "id": "n4-tFl(JKOvJ3",
@@ -14663,7 +15808,10 @@
 "meaningEn": "reverse side, back",
 "meaningRu": "изнанка; оборотная (левая, задняя, внутренняя) сторона; подкладка; чёрный ход",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"り"
+]
 },
 {
 "id": "n4-Fly+C7B(R*",
@@ -14676,7 +15824,11 @@
 "meaningEn": "good, advantage, in order to",
 "meaningRu": "для, ради (кого-чего-л.); (после гл. в 3-й основе) для того, чтобы; из-за, вследствие (чего-л.), благодаря (чему-л.); (после гл.) из-за (вследствие того, что)…",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"す",
+"い"
+]
 },
 {
 "id": "n4-ok-j:Fq]#X",
@@ -14754,7 +15906,10 @@
 "meaningEn": "city",
 "meaningRu": "город; городской; муниципальный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いち"
+]
 },
 {
 "id": "n4-tGG+yHdqmL",
@@ -14780,7 +15935,10 @@
 "meaningEn": "play",
 "meaningRu": "игра (детская, спортивная, карточная); развлечение, гулянье, приятное времяпрепровождение; прогулка, пикник, экскурсия [на лоно природы]; кутёж, попойка",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"すさび"
+]
 },
 {
 "id": "n4-QsqU&|{INc",
@@ -14793,7 +15951,10 @@
 "meaningEn": "preparation",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"したく"
+]
 },
 {
 "id": "n4-BA.Jz]NK1.",
@@ -14819,7 +15980,10 @@
 "meaningEn": "to be visible; -- polite verb meaning 来る (くる) --",
 "meaningRu": "мочь видеть; быть видимым, виднеться; показываться; появляться",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"まみえる"
+]
 },
 {
 "id": "n4-vgB;={Nvrv",
@@ -14832,7 +15996,11 @@
 "meaningEn": "enough",
 "meaningRu": "достаточно, вдоволь; вполне; достаточный; полный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じゅっぷん",
+"じっぷん"
+]
 },
 {
 "id": "n4-y~nFfa-~?d",
@@ -14845,7 +16013,11 @@
 "meaningEn": "sound, note",
 "meaningRu": "звук; шум; (в зависимости от контекста) гул, грохот, стук, треск; всплеск",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"おん",
+"ね"
+]
 },
 {
 "id": "n4->[X6H]9HU",
@@ -14936,7 +16108,10 @@
 "meaningEn": "import",
 "meaningRu": "ввоз, импорт; ввозить, импортировать; импортный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しゅにゅう"
+]
 },
 {
 "id": "n4-KqUGjMWU_#",
@@ -14962,7 +16137,10 @@
 "meaningEn": "metropolitan",
 "meaningRu": "столичный, городской",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"みやこ"
+]
 },
 {
 "id": "n4-r<I`MSX5aQ",
@@ -15028,7 +16206,10 @@
 "meaningEn": "island",
 "meaningRu": "остров; островной; (диал.) Сима (название увеселительных кварталов в Киото и Осака)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"とう"
+]
 },
 {
 "id": "n4-Me$$/AnEcv",
@@ -15054,7 +16235,10 @@
 "meaningEn": "to slide, to slip",
 "meaningRu": "скользить; быть скользким (гладким); соскользнуть, выскользнуть; поскользнуться",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぬめる"
+]
 },
 {
 "id": "n4-tq|Owona;B",
@@ -15145,7 +16329,12 @@
 "meaningEn": "wife (humble)",
 "meaningRu": "жена; жениться, брать в жёны; приправа, гарнир (гл. обр. к сасими); фронтон двухскатной крыши",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"め",
+"さい",
+"そばめ"
+]
 },
 {
 "id": "n4-A1{^9x(Ly$",
@@ -15171,7 +16360,10 @@
 "meaningEn": "condition, state, health",
 "meaningRu": "состояние, положение; условия; удобство; [при]годность",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぐわい"
+]
 },
 {
 "id": "n4-Qr]]OTGag7",
@@ -15186,7 +16378,11 @@
 "meaningEn": "solid, hard, firm",
 "meaningRu": "твёрдый, крепкий; тугой, тесный; твёрдый, непоколебимый; серьёзный, порядочный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けん",
+"こう"
+]
 },
 {
 "id": "n4-Q9!i44Gj}q",
@@ -15238,7 +16434,10 @@
 "meaningEn": "hair",
 "meaningRu": "волосы (на голове)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"はつ"
+]
 },
 {
 "id": "n4-rN#1gCRiI^",
@@ -15277,7 +16476,13 @@
 "meaningEn": "space, interval",
 "meaningRu": "промежуток, расстояние; интервал; (связ.) период времени; взаимоотношения",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ま",
+"はざま",
+"かん",
+"けん"
+]
 },
 {
 "id": "n4-yOSz]L8FJS",
@@ -15316,7 +16521,10 @@
 "meaningEn": "branch, twig",
 "meaningRu": "ветвь, ветка; ответвление; прут",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"し"
+]
 },
 {
 "id": "n4-k;2({qLOGz",
@@ -15407,7 +16615,10 @@
 "meaningEn": "broadcasting",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ほうそう"
+]
 },
 {
 "id": "n4-LbbPDli%;(",
@@ -15485,7 +16696,10 @@
 "meaningEn": "rural, countryside",
 "meaningRu": "деревня, сельская местность, провинция; деревенский, сельский, провинциальный; родные места",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"でんしゃ"
+]
 },
 {
 "id": "n4-JSBDi~:Uul",
@@ -15563,7 +16777,10 @@
 "meaningEn": "lost article, something forgotten",
 "meaningRu": "забытая вещь; [по]забыть (где-л. что-л.)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"わすれもん"
+]
 },
 {
 "id": "n4-d9,VKd=RU=",
@@ -15589,7 +16806,10 @@
 "meaningEn": "arm (in reference to body)",
 "meaningRu": "рука (гл. обр. от плеча до кисти); умение, мастерство; способности; искусный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かいな"
+]
 },
 {
 "id": "n4-usS4^zwn[>",
@@ -15602,7 +16822,10 @@
 "meaningEn": "reason; explanation",
 "meaningRu": "смысл, суть; причина, повод, основание; обстоятельства",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"やく"
+]
 },
 {
 "id": "n4-H:BcaGHLGe",
@@ -15615,7 +16838,10 @@
 "meaningEn": "consent, acceptance",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しょうち"
+]
 },
 {
 "id": "n4-BMMWqQZ#[,",
@@ -15721,7 +16947,10 @@
 "meaningEn": "Buddhist temple",
 "meaningRu": "буддийский храм",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じ"
+]
 },
 {
 "id": "n4-m30?cbGY7<",
@@ -15916,7 +17145,12 @@
 "meaningEn": "Mr., Mrs., Ms.",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ざま",
+"よう",
+"ためし"
+]
 },
 {
 "id": "n4-k8%o+}YbEd",
@@ -15942,7 +17176,10 @@
 "meaningEn": "to descend, to drop, to fall",
 "meaningRu": "свешиваться, висеть; спускаться, спадать; падать, понижаться (о ценах, температуре); уходить",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"くだる"
+]
 },
 {
 "id": "n4-paD_A<.{(!",
@@ -15955,7 +17192,11 @@
 "meaningEn": "letter; character",
 "meaningRu": "буква; иероглиф; знак; (перен.) почерк, начертание",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あざ",
+"あざな"
+]
 },
 {
 "id": "n4-Q{IM`lB,o7",
@@ -15994,7 +17235,10 @@
 "meaningEn": "to be empty (in reference to people), to be less crowded",
 "meaningRu": "быть пустым (незанятым, свободным) (о чём-либо)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あく"
+]
 },
 {
 "id": "n4-qc]3W&Jc<m",
@@ -16046,7 +17290,11 @@
 "meaningEn": "~ age; period",
 "meaningRu": "(часто после числ.) поколение; (после обозначения лет) годы",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しろ",
+"よ"
+]
 },
 {
 "id": "n4-P^V7$JoB=L",
@@ -16085,7 +17333,10 @@
 "meaningEn": "leaving hospital",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"たいいん"
+]
 },
 {
 "id": "n4-PN~#oqMNRx",
@@ -16215,7 +17466,12 @@
 "meaningEn": "way, manner, kind",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ざま",
+"さま",
+"ためし"
+]
 },
 {
 "id": "n4-ISv;l<*PQR",
@@ -16254,7 +17510,15 @@
 "meaningEn": "honorable ~",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ぎょ",
+"み",
+"おおん",
+"おおむ",
+"お",
+"おん"
+]
 },
 {
 "id": "n4-C^vt]hY6vW",
@@ -16267,7 +17531,10 @@
 "meaningEn": "peace of mind, relief",
 "meaningRu": "[душевное] спокойствие; быть спокойным; успокаиваться; спокойно",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あんじん"
+]
 },
 {
 "id": "n4-wOi%P<vl?O",
@@ -16358,7 +17625,10 @@
 "meaningEn": "looking after; to look after",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"せわ"
+]
 },
 {
 "id": "n4-hCRlD3m.g(",
@@ -16475,7 +17745,12 @@
 "meaningEn": "you (informal for men)",
 "meaningRu": "1. ты; 2. (уст.) господин; государь",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"くん",
+"ぎみ",
+"きんじ"
+]
 },
 {
 "id": "n4-np-S*rxEi@",
@@ -16514,7 +17789,10 @@
 "meaningEn": "the other day, recently",
 "meaningRu": "недавно, [в] последнее время, на днях, несколько дней тому назад; с недавних пор; недавний; прошлый",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"このかん"
+]
 },
 {
 "id": "n4-j4zgBW-)uI",
@@ -16527,7 +17805,10 @@
 "meaningEn": "appearance, manner, shape, form, posture",
 "meaningRu": "форма; фигура (человека); [внешний] вид; покрой (одежды)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"かっこ"
+]
 },
 {
 "id": "n4-l%US3Ov|)s",
@@ -16577,7 +17858,11 @@
 "meaningEn": "tomorrow",
 "meaningRu": "завтрашний день; завтра; 1. завтрашний день; 2. завтра",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"あした",
+"みょうにち"
+]
 },
 {
 "id": "n4-hH4(GI}wN&",
@@ -16590,7 +17875,10 @@
 "meaningEn": "departure",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しゅっぱつ"
+]
 },
 {
 "id": "n4-udBE2Kt)`=",
@@ -16603,7 +17891,10 @@
 "meaningEn": "(humble) (polite) seeing, look at",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"はいけん"
+]
 },
 {
 "id": "n4-G?t1hbgS`?",
@@ -16681,7 +17972,12 @@
 "meaningEn": "Mr. (junior) ~, master ~",
 "meaningRu": "-кун (суф. к именам и фамилиям при фамильярном обращении или обращении к сверстнику); товарищ, господин (в публичных выступлениях)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"きみ",
+"ぎみ",
+"きんじ"
+]
 },
 {
 "id": "n4-Bv6:t/{x_6",
@@ -16824,7 +18120,17 @@
 "meaningEn": "neck",
 "meaningRu": "шея; горлышко (бутылки и т. п.); воротник (часть одежды); голова",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しるし",
+"しゅ",
+"つかさ",
+"おびと",
+"おうと",
+"このかみ",
+"かしら",
+"こうべ"
+]
 },
 {
 "id": "n4-p%bF6rAi^7",
@@ -16850,7 +18156,10 @@
 "meaningEn": "substitute, replacement",
 "meaningRu": "смена, замена; замена; возмещение, компенсация; в возмещение, в компенсацию",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"がわり"
+]
 },
 {
 "id": "n4-KT@^}h^l+<",
@@ -16941,7 +18250,10 @@
 "meaningEn": "factory",
 "meaningRu": "фабрика, завод; мастерская; завод, фабрика; заводской, фабричный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こうば"
+]
 },
 {
 "id": "n4-dT=BbRaUvW",
@@ -17101,7 +18413,10 @@
 "meaningEn": "to become dirty",
 "meaningRu": "пачкаться, загрязняться",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けがれる"
+]
 },
 {
 "id": "n4-p8o.J&l.y:",
@@ -17127,7 +18442,10 @@
 "meaningEn": "experience",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"けいけん"
+]
 },
 {
 "id": "n4-vi?&`a{.eH",
@@ -17153,7 +18471,10 @@
 "meaningEn": "sand",
 "meaningRu": "мелкий щебень; песок",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"いさご"
+]
 },
 {
 "id": "n4-Cqbq5lE;g6",
@@ -17309,7 +18630,10 @@
 "meaningEn": "middle, center",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"まなか"
+]
 },
 {
 "id": "n4-g9-rOAl2<k",
@@ -17322,7 +18646,10 @@
 "meaningEn": "to return (v.i.); to come back",
 "meaningRu": "возвращаться, идти назад; быть возвращённым (о вещах, товарах и т. п.); пятиться, отступать назад",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もとる"
+]
 },
 {
 "id": "n4-r,JjBHrK!8",
@@ -17361,7 +18688,10 @@
 "meaningEn": "grass",
 "meaningRu": "трава; крытый соломой",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"そう"
+]
 },
 {
 "id": "n4-C3zU]</XPv",
@@ -17387,7 +18717,10 @@
 "meaningEn": "these days, nowadays",
 "meaningRu": "сейчас, теперь; [в] эти дни; нынешний, настоящий; современный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"このころ"
+]
 },
 {
 "id": "n4-l{^{>8a$f>",
@@ -17452,7 +18785,10 @@
 "meaningEn": "hospitalization",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"にゅういん"
+]
 },
 {
 "id": "n4-Fu#~2.ajY<",
@@ -17491,7 +18827,10 @@
 "meaningEn": "the town of ~",
 "meaningRu": "тё: (мера длины = 109,09 м); улица; квартал; город (небольшой)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"まち"
+]
 },
 {
 "id": "n4-x>KuTt~>`B",
@@ -17530,7 +18869,10 @@
 "meaningEn": "sightseeing",
 "meaningRu": "осмотр (города и т. п.); осматривать, смотреть (достопримечательности и т. п.); вид, зрелище",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"みもの"
+]
 },
 {
 "id": "n4-h,~$1#Tmi]",
@@ -17543,7 +18885,10 @@
 "meaningEn": "consultation",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"そうだん"
+]
 },
 {
 "id": "n4-NoACr|m()D",
@@ -17621,7 +18966,10 @@
 "meaningEn": "meal",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"しょくじ"
+]
 },
 {
 "id": "n4-y:GH2MLVp!",
@@ -17647,7 +18995,11 @@
 "meaningEn": "daughter (humble)",
 "meaningRu": "дочь; девушка",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"じょう",
+"こ"
+]
 },
 {
 "id": "n4-qZk(zY%Dgg",
@@ -17660,7 +19012,10 @@
 "meaningEn": "hot water",
 "meaningRu": "горячая вода; ванна; баня; горячий источник",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"タン"
+]
 },
 {
 "id": "n4-G%KC6%zs?X",
@@ -17699,7 +19054,10 @@
 "meaningEn": "lake",
 "meaningRu": "озеро; пруд; озёрный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"こ"
+]
 },
 {
 "id": "n4-dj|VykRm7g",
@@ -17738,7 +19096,10 @@
 "meaningEn": "living, life; to live",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"せいかつ"
+]
 },
 {
 "id": "n4-IpR-(E.>}{",
@@ -17751,7 +19112,10 @@
 "meaningEn": "thread",
 "meaningRu": "нить, нитка; нити, пряжа; шнур; леса",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"し"
+]
 },
 {
 "id": "n4-A95yiv24#q",
@@ -17790,7 +19154,10 @@
 "meaningEn": "number ~ sequence, ~nd; ~th",
 "meaningRu": "(суф. порядковых числительных); (связ.:); скважина; ячея (сети, сита и т. п.)",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"もく"
+]
 },
 {
 "id": "n4-A~P5;`m>{J",
@@ -17842,7 +19209,11 @@
 "meaningEn": "cotton",
 "meaningRu": "[хлопчато]бумажная ткань; хлопчатобумажный",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"きわた",
+"ゆう"
+]
 },
 {
 "id": "n4-tgSB[Csamk",
@@ -17855,7 +19226,11 @@
 "meaningEn": "export",
 "meaningRu": "",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"ゆしゅつ",
+"しゅしゅつ"
+]
 },
 {
 "id": "n4-GKLj7~1p[w",
@@ -17946,7 +19321,11 @@
 "meaningEn": "fairly well, to a large extent, considerably, pretty much",
 "meaningRu": "[довольно] много; очень, весьма, значительно",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"だいぶん",
+"おおいた"
+]
 },
 {
 "id": "n4-bsnv=TM#%{",
@@ -18011,7 +19390,10 @@
 "meaningEn": "finger",
 "meaningRu": "палец",
 "level": "N4",
-"hasKanji": true
+"hasKanji": true,
+"altReadings": [
+"さし"
+]
 },
 {
 "id": "n4-xyC3_bE-{d",
