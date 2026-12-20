@@ -90,3 +90,10 @@ button.link { border: none; background: none; text-decoration: underline; color:
 .regrade .current { border-color: var(--accent); font-weight: 600; }
 .notice { min-height: 24px; text-align: center; max-width: 640px; }
 .row.center { justify-content: center; }
+/* Поле ответа: шрифт для латиницы и кириллицы — системный, кана берётся из японского шрифта.
+   Японские шрифты рисуют кириллицу широкими знаками, из-за этого подсказка не помещалась. */
+.answer { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif; letter-spacing: normal; }
+.answer::placeholder { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 16px; letter-spacing: normal; }
+.badge.known { background: #c8e6c9; color: #1b5e20; }
+.badge.trouble { background: #ffcdd2; color: #8e1b1b; }
+@media (max-width: 640px) { .answer-row { flex-wrap: wrap; justify-content: center; } .answer { width: 100%; } .kanji { font-size: 72px; } }

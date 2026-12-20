@@ -28,8 +28,9 @@ describe('приложение в браузере (happy-dom)', () => {
     await tick(100);
   });
 
-  it('главная показывает 10 новых слов', () => {
-    expect($('.hero .big').textContent).toBe('10');
+  it('по умолчанию режим весов: тест из 20 слов', () => {
+    expect($('.hero .big').textContent).toBe('20');
+    expect($('.hero button').textContent).toBe('Начать тест');
   });
 
   it('ответ сразу оценивается, прошлый ответ видно и можно переоценить', async () => {
@@ -44,6 +45,7 @@ describe('приложение в браузере (happy-dom)', () => {
     expect($('.last').className).toContain('ok');
     expect($('.last-main').textContent).toContain(word1.readings[0]);
     expect($('.last-sub').textContent).toContain('Хорошо');
+    expect($('.last-sub').textContent).toContain('вес 1.0 → 0.40');
     const c1 = data().progress[word1.id].cards.reading!;
     expect(c1.state).not.toBe(State.New);
     expect(data().log[0]).toMatchObject({ wordId: word1.id, rating: 3, correct: true });
@@ -57,6 +59,8 @@ describe('приложение в браузере (happy-dom)', () => {
     const c2 = data().progress[word2.id].cards.reading!;
     expect(c2.due.getTime() - Date.now()).toBeLessThan(10 * 60_000);
     expect(data().log[1]).toMatchObject({ rating: 1, correct: false });
+    expect(data().progress[word2.id].weights!.reading!.w).toBe(4);
+    expect($('.last-sub').textContent).toContain('вес 1.0 → 4.0');
 
     // «Засчитать (опечатка)» переоценивает прошлый ответ без повторного журнала
     const shown = $('.kanji').textContent;
@@ -65,6 +69,7 @@ describe('приложение в браузере (happy-dom)', () => {
     expect(data().log.length).toBe(2);
     expect(data().log[1]).toMatchObject({ rating: 3, correct: true });
     expect(data().progress[word2.id].cards.reading!.reps).toBe(1);
+    expect(data().progress[word2.id].weights!.reading).toMatchObject({ w: 0.4, seen: 1, wrong: 0 });
     expect($('.last').className).toContain('ok');
     expect($('.kanji').textContent).toBe(shown);
 

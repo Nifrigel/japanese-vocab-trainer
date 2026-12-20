@@ -29,9 +29,20 @@ export interface Word {
  * Прогресс по слову. Чтение и значение — два независимых навыка
  * со своими карточками FSRS. В версии 1 тренируется только чтение.
  */
+export interface WeightState {
+  /** Вес слова: чем больше, тем чаще оно попадает в тест. Новое слово — 1. */
+  w: number;
+  seen: number;
+  wrong: number;
+  lastAt: string;
+}
+
 export interface Progress {
   wordId: string;
+  /** Карточки FSRS (режим «Интервальные повторения»). */
   cards: Partial<Record<Skill, Card>>;
+  /** Веса (режим «Как в Obenkyo»). */
+  weights?: Partial<Record<Skill, WeightState>>;
   /** Слово из N5/N4, которое добавлено и в «Мои слова». */
   pinned?: boolean;
   /** «Уже знаю — не показывать». */
@@ -53,14 +64,37 @@ export interface ReviewLogEntry {
 
 export type ListKey = 'N5' | 'N4' | 'mine';
 
+export type Algorithm = 'weights' | 'fsrs';
+
 export interface Settings {
+  /** Версия данных настроек, нужна для переноса прогресса между версиями. */
+  version: number;
+  algorithm: Algorithm;
+  /** Режим весов: вопросов в одном тесте. */
+  testSize: number;
+  /** Режим весов: множитель веса после верного ответа («Хорошо»). */
+  correctFactor: number;
+  /** Режим весов: множитель веса после ошибки. */
+  wrongFactor: number;
+  minWeight: number;
+  maxWeight: number;
+  /** Режим FSRS: новых слов в день. */
   newPerDay: number;
   retention: number;
   lists: Record<ListKey, boolean>;
   newOrder: 'list' | 'random';
 }
 
+export const SETTINGS_VERSION = 2;
+
 export const DEFAULT_SETTINGS: Settings = {
+  version: SETTINGS_VERSION,
+  algorithm: 'weights',
+  testSize: 20,
+  correctFactor: 0.4,
+  wrongFactor: 4,
+  minWeight: 0.02,
+  maxWeight: 50,
   newPerDay: 10,
   retention: 0.9,
   lists: { N5: true, N4: false, mine: true },

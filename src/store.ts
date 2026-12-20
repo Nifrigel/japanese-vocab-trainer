@@ -1,6 +1,7 @@
 import { createStore, get, set, del } from 'idb-keyval';
 import type { Card } from 'ts-fsrs';
-import { DEFAULT_SETTINGS, type Progress, type ReviewLogEntry, type Settings, type Word } from './types';
+import { rebuildWeightsFromLog } from './weights';
+import { DEFAULT_SETTINGS, SETTINGS_VERSION, type Progress, type ReviewLogEntry, type Settings, type Word } from './types';
 
 const db = createStore('japanese-vocab-trainer', 'kv');
 
@@ -18,12 +19,26 @@ export async function loadData(): Promise<AppData> {
     get<Word[]>('customWords', db),
     get<ReviewLogEntry[]>('log', db),
   ]);
-  return {
+  const d: AppData = {
     settings: { ...DEFAULT_SETTINGS, ...settings, lists: { ...DEFAULT_SETTINGS.lists, ...settings?.lists } },
     progress: progress ?? {},
     customWords: customWords ?? [],
     log: log ?? [],
   };
+  if (migrate(d, settings?.version)) await saveAll(d);
+  return d;
+}
+
+/**
+ * Перенос данных со старых версий. Версия 1 знала только FSRS: веса для режима
+ * «как в Obenkyo» пересчитываются по журналу ответов, прогресс FSRS остаётся как был.
+ */
+function migrate(d: AppData, fromVersion: number | undefined): boolean {
+  if ((fromVersion ?? 1) >= SETTINGS_VERSION) return false;
+  rebuildWeightsFromLog(d);
+  d.settings.version = SETTINGS_VERSION;
+  d.settings.algorithm = 'weights';
+  return d.log.length > 0;
 }
 
 export const saveSettings = (s: Settings) => set('settings', s, db);
@@ -67,10 +82,12 @@ export function parseImport(text: string): AppData {
     }
     progress[id] = { ...p, cards };
   }
-  return {
+  const d: AppData = {
     settings: { ...DEFAULT_SETTINGS, ...raw.settings, lists: { ...DEFAULT_SETTINGS.lists, ...raw.settings?.lists } },
     progress,
     customWords: raw.customWords ?? [],
     log: raw.log ?? [],
   };
+  migrate(d, raw.settings?.version);
+  return d;
 }

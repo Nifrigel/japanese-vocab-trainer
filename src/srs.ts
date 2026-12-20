@@ -44,6 +44,11 @@ export interface QueueItem {
   isNew: boolean;
 }
 
+/** Слова, которые могут попасть в тренировку чтения: с кандзи, не исключены, из включённых списков. */
+export function eligibleWords(data: AppData, words: Word[]): Word[] {
+  return words.filter((w) => w.hasKanji && !data.progress[w.id]?.suspended && inEnabledLists(w, data.progress[w.id], data.settings.lists));
+}
+
 /** Собирает очередь тренировки чтения: сначала слова к повторению, затем новые в пределах дневной нормы. */
 export function buildReadingQueue(data: AppData, words: Word[], now = new Date()): QueueItem[] {
   const { settings, progress } = data;
