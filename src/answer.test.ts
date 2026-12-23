@@ -43,3 +43,18 @@ describe('другие чтения из словаря', () => {
     expect(checkReading('jouzu', jouzu)).toBe('correct');
   });
 });
+
+describe('сурю-глаголы без する в написании', () => {
+  it('承知: shouchi — верно, shouchisuru тоже принимается', () => {
+    const w = BUILTIN_WORDS.find((x) => x.forms[0] === '承知')!;
+    expect(w.readings[0]).toBe('しょうち');
+    expect(checkReading('shouchi', w)).toBe('correct');
+    expect(checkReading('shouchisuru', w)).toBe('correct');
+  });
+  it('ни одно слово не требует する, если его нет в написании', () => {
+    for (const w of BUILTIN_WORDS) {
+      if (w.forms.some((f) => f.endsWith('する'))) continue;
+      expect(w.readings[0].endsWith('する'), w.forms[0]).toBe(false);
+    }
+  });
+});

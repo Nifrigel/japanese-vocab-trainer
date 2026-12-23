@@ -220,7 +220,7 @@ function applyBoth(wordId: string, rating: Grade, at: Date) {
 
 /** Нужно ли вернуть слово в текущую тренировку. */
 function wantsRequeue(s: Session, w: Word, rating: Grade, card: Card, at: Date): boolean {
-  if (isWeights()) return rating === Rating.Again && !s.retried.has(w.id);
+  if (isWeights()) return data.settings.retryInTest && rating === Rating.Again && !s.retried.has(w.id);
   return card.due.getTime() - at.getTime() < REQUEUE_WITHIN_MS;
 }
 
@@ -595,10 +595,13 @@ function settingsView(): Node {
     s.algorithm === 'weights' ? [
       h('p', { class: 'hint' }, 'Каждый тест собирается из всех слов выбранных списков. У нового слова вес 1. ',
         'Чем больше вес, тем чаще слово попадается. После верного ответа вес умножается на первый множитель, после ошибки — на второй. ',
-        '«Трудно» действует вдвое мягче «Хорошо», «Легко» — вдвое сильнее. Слово с ошибкой ещё раз спрашивается в том же тесте.'),
+        '«Трудно» действует вдвое мягче «Хорошо», «Легко» — вдвое сильнее. Вес держится в пределах от 0,02 до 10.'),
       numField('Вопросов в тесте', s.testSize, 5, 200, 1, (v) => { s.testSize = Math.round(v); }),
       numField('Множитель веса после верного ответа', s.correctFactor, 0.05, 0.95, 0.05, (v) => { s.correctFactor = v; }),
       numField('Множитель веса после ошибки', s.wrongFactor, 1.5, 20, 0.5, (v) => { s.wrongFactor = v; }),
+      h('label', { class: 'check' },
+        h('input', { type: 'checkbox', checked: s.retryInTest, onchange: (e: Event) => { s.retryInTest = (e.target as HTMLInputElement).checked; void save(); } }),
+        'После ошибки спросить слово ещё раз в том же тесте'),
       h('p', { class: 'hint' }, `Пример: слово с одной ошибкой получает вес ${fmtW(s.wrongFactor)}, после верного ответа — ${fmtW(s.wrongFactor * s.correctFactor)}, `,
         `после второго верного — ${fmtW(s.wrongFactor * s.correctFactor ** 2)}. Новое слово с весом 1 после верного ответа — ${fmtW(s.correctFactor)}.`),
     ] : [

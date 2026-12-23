@@ -78,6 +78,8 @@ export interface Settings {
   wrongFactor: number;
   minWeight: number;
   maxWeight: number;
+  /** Режим весов: после ошибки спросить слово ещё раз в том же тесте. */
+  retryInTest: boolean;
   /** Режим FSRS: новых слов в день. */
   newPerDay: number;
   retention: number;
@@ -85,7 +87,7 @@ export interface Settings {
   newOrder: 'list' | 'random';
 }
 
-export const SETTINGS_VERSION = 2;
+export const SETTINGS_VERSION = 3;
 
 export const DEFAULT_SETTINGS: Settings = {
   version: SETTINGS_VERSION,
@@ -94,7 +96,8 @@ export const DEFAULT_SETTINGS: Settings = {
   correctFactor: 0.4,
   wrongFactor: 4,
   minWeight: 0.02,
-  maxWeight: 50,
+  maxWeight: 10,
+  retryInTest: false,
   newPerDay: 10,
   retention: 0.9,
   lists: { N5: true, N4: false, mine: true },

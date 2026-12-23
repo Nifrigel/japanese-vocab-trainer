@@ -113,7 +113,17 @@ def main(n5, n4, rus, eng):
         st = stats.setdefault(level, {'total': 0, 'kanji': 0, 'ru': 0})
         for row in csv.DictReader(open(path, encoding='utf-8')):
             forms = split_forms(row['expression'])
-            readings = split_forms(row['reading'])
+            readings = split_forms(row['reading']) or [f for f in forms if not KANJI_RE.search(f)]
+            # В списке N4 у части сурю-глаголов чтение записано с する (承知 → しょうちする),
+            # а написание без него. Спрашиваем то, что написано; вариант с する тоже принимаем.
+            if not any(f.endswith('する') for f in forms):
+                fixed = []
+                for r in readings:
+                    if r.endswith('する') and len(r) > 2:
+                        fixed += [r[:-2], r]
+                    else:
+                        fixed.append(r)
+                readings = list(dict.fromkeys(fixed))
             key = (row['expression'], row['reading'])
             if key in seen:
                 continue

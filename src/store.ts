@@ -34,11 +34,19 @@ export async function loadData(): Promise<AppData> {
  * «как в Obenkyo» пересчитываются по журналу ответов, прогресс FSRS остаётся как был.
  */
 function migrate(d: AppData, fromVersion: number | undefined): boolean {
-  if ((fromVersion ?? 1) >= SETTINGS_VERSION) return false;
+  const from = fromVersion ?? 1;
+  if (from >= SETTINGS_VERSION) return false;
+  if (from < 2) {
+    d.settings.algorithm = 'weights';
+  }
+  if (from < 3) {
+    // Версия 3: потолок веса 10 вместо 50 и без повтора ошибки в том же тесте.
+    d.settings.maxWeight = DEFAULT_SETTINGS.maxWeight;
+    d.settings.retryInTest = DEFAULT_SETTINGS.retryInTest;
+  }
   rebuildWeightsFromLog(d);
   d.settings.version = SETTINGS_VERSION;
-  d.settings.algorithm = 'weights';
-  return d.log.length > 0;
+  return true;
 }
 
 export const saveSettings = (s: Settings) => set('settings', s, db);

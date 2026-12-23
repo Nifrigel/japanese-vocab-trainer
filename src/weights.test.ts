@@ -64,3 +64,20 @@ describe('перенос прогресса', () => {
     expect(back.progress.b.weights!.reading!.seen).toBe(1);
   });
 });
+
+describe('выборка теста', () => {
+  it('берёт слова из всей выборки, а не из маленького подмножества', () => {
+    const d = data();
+    const pool = words(563);
+    const seen = new Set<string>();
+    for (let i = 0; i < 100; i++) for (const w of pickTest(d, pool)) seen.add(w.id);
+    // 100 тестов по 20 вопросов при равных весах покрывают почти все 563 слова
+    expect(seen.size).toBeGreaterThan(540);
+  });
+  it('по умолчанию ошибка не повторяется в том же тесте, потолок веса 10', () => {
+    expect(DEFAULT_SETTINGS.retryInTest).toBe(false);
+    let ws = nextWeight(undefined, 1, s, at);
+    ws = nextWeight(ws, 1, s, at);
+    expect(ws.w).toBe(10);
+  });
+});

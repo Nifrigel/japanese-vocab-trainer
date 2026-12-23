@@ -10619,15 +10619,13 @@
 "運動"
 ],
 "readings": [
+"うんどう",
 "うんどうする"
 ],
 "meaningEn": "exercise",
-"meaningRu": "",
+"meaningRu": "движение; двигаться; быть в движении; физкультура, спорт",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"うんどう"
-]
+"hasKanji": true
 },
 {
 "id": "n4-i[hf?*~a)V",
@@ -10716,15 +10714,13 @@
 "心配"
 ],
 "readings": [
+"しんぱい",
 "しんぱいする"
 ],
 "meaningEn": "worry, concern",
-"meaningRu": "",
+"meaningRu": "беспокойство, волнение, опасение, озабоченность; беспокойный, тревожный; беспокоиться, волноваться, тревожиться, быть обеспокоенным (озабоченным)",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"しんぱい"
-]
+"hasKanji": true
 },
 {
 "id": "n4-pvVM*k}K*D",
@@ -11866,15 +11862,13 @@
 "出席"
 ],
 "readings": [
+"しゅっせき",
 "しゅっせきする"
 ],
 "meaningEn": "attendance",
-"meaningRu": "",
+"meaningRu": "присутствие (напр. на заседании, занятиях); посещение (заседаний, занятий и т. п.); присутствовать; посещать",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"しゅっせき"
-]
+"hasKanji": true
 },
 {
 "id": "n4-jmL@^X(3xD",
@@ -12378,15 +12372,13 @@
 "故障"
 ],
 "readings": [
+"こしょう",
 "こしょうする"
 ],
 "meaningEn": "breakdown",
-"meaningRu": "",
+"meaningRu": "препятствие, помеха; авария; порча, повреждение, поломка, неисправность, неполадки; возражение",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"こしょう"
-]
+"hasKanji": true
 },
 {
 "id": "n4-t<Fy!4ZXqc",
@@ -12561,15 +12553,13 @@
 "準備"
 ],
 "readings": [
+"じゅんび",
 "じゅんびする"
 ],
 "meaningEn": "prepare",
-"meaningRu": "",
+"meaningRu": "подготовка, приготовления (к чему-л.); готовность; подготовительный; запасной, резервный",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"じゅんび"
-]
+"hasKanji": true
 },
 {
 "id": "n4-e<Tae_jQo4",
@@ -13685,15 +13675,13 @@
 "挨拶"
 ],
 "readings": [
+"あいさつ",
 "あいさつする"
 ],
 "meaningEn": "greet(ing)",
-"meaningRu": "",
+"meaningRu": "приветствие; приветствовать (кого-л.); здороваться, прощаться (с кем-л.); ответ",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"あいさつ"
-]
+"hasKanji": true
 },
 {
 "id": "n4-Cd#u9/v:Pu",
@@ -14003,15 +13991,13 @@
 "運転"
 ],
 "readings": [
+"うんてん",
 "うんてんする"
 ],
 "meaningEn": "driving",
-"meaningRu": "",
+"meaningRu": "движение, ход, работа; эксплуатация (станка и т. п.); вождение, пилотирование, управление; приводить в движение, запускать",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"うんてん"
-]
+"hasKanji": true
 },
 {
 "id": "n4-nV=]]BK.9=",
@@ -14181,15 +14167,13 @@
 "案内"
 ],
 "readings": [
+"あんない",
 "あんないする"
 ],
 "meaningEn": "information, guidance",
-"meaningRu": "",
+"meaningRu": "провожать (куда-л.); показывать (дорогу, город, музей и т. п.); приглашение; приглашать",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"あんない"
-]
+"hasKanji": true
 },
 {
 "id": "n4-D<g$_r(YBs",
@@ -14275,15 +14259,13 @@
 "招待"
 ],
 "readings": [
+"しょうたい",
 "しょうたいする"
 ],
 "meaningEn": "invitation",
-"meaningRu": "",
+"meaningRu": "приглашение; приглашать (звать) [в гости]; по (чьему-л.) приглашению",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"しょうたい"
-]
+"hasKanji": true
 },
 {
 "id": "n4-v%J5x[E:;(",
@@ -14440,9 +14422,11 @@
 "forms": [
 "ごらんになる"
 ],
-"readings": [],
+"readings": [
+"ごらんになる"
+],
 "meaningEn": "-- honorific expression for みる --",
-"meaningRu": "",
+"meaningRu": "смотреть (о 2-м и 3-м лице)",
 "level": "N4",
 "hasKanji": false
 },
@@ -14757,15 +14741,13 @@
 "遠慮"
 ],
 "readings": [
+"えんりょ",
 "えんりょする"
 ],
 "meaningEn": "restraint, reserve, hesitate",
-"meaningRu": "",
+"meaningRu": "предусмотрительность; дальновидность; предусмотрительный; дальновидный",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"えんりょ"
-]
+"hasKanji": true
 },
 {
 "id": "n4-Iq_q:mI=}n",
@@ -14899,15 +14881,13 @@
 "入学"
 ],
 "readings": [
+"にゅうがく",
 "にゅうがくする"
 ],
 "meaningEn": "entry to school or university",
-"meaningRu": "",
+"meaningRu": "поступление в школу (училище, университет (и т. п.)); поступать в школу (училище (и т. п.))",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"にゅうがく"
-]
+"hasKanji": true
 },
 {
 "id": "n4-Ef_Twp5ERS",
@@ -15077,14 +15057,14 @@
 "生産"
 ],
 "readings": [
+"せいさん",
 "せいさんする"
 ],
 "meaningEn": "production; to produce",
-"meaningRu": "",
+"meaningRu": "производство; производить",
 "level": "N4",
 "hasKanji": true,
 "altReadings": [
-"せいさん",
 "せいざん"
 ]
 },
@@ -15719,15 +15699,13 @@
 "計画"
 ],
 "readings": [
+"けいかく",
 "けいかくする"
 ],
 "meaningEn": "plan, project, schedule",
-"meaningRu": "",
+"meaningRu": "план, проект; программа; намерение; расчёт",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"けいかく"
-]
+"hasKanji": true
 },
 {
 "id": "n4-QBI<)8t#SN",
@@ -15946,15 +15924,13 @@
 "支度"
 ],
 "readings": [
+"したく",
 "したくする"
 ],
 "meaningEn": "preparation",
-"meaningRu": "",
+"meaningRu": "приготовления, подготовка; сборы (к отъезду); готовиться, собираться (к отъезду); гардероб",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"したく"
-]
+"hasKanji": true
 },
 {
 "id": "n4-BA.Jz]NK1.",
@@ -16610,15 +16586,13 @@
 "放送"
 ],
 "readings": [
+"ほうそう",
 "ほうそうする"
 ],
 "meaningEn": "broadcasting",
-"meaningRu": "",
+"meaningRu": "[радио]передача; телепередача; радиовещание; передавать по радио (по телевидению)",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"ほうそう"
-]
+"hasKanji": true
 },
 {
 "id": "n4-LbbPDli%;(",
@@ -16833,15 +16807,13 @@
 "承知"
 ],
 "readings": [
+"しょうち",
 "しょうちする"
 ],
 "meaningEn": "consent, acceptance",
-"meaningRu": "",
+"meaningRu": "согласие; соглашаться; принимать (предложение и т. п.); осведомлённость (в чём-л.)",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"しょうち"
-]
+"hasKanji": true
 },
 {
 "id": "n4-BMMWqQZ#[,",
@@ -17328,15 +17300,13 @@
 "退院"
 ],
 "readings": [
+"たいいん",
 "たいいんする"
 ],
 "meaningEn": "leaving hospital",
-"meaningRu": "",
+"meaningRu": "выходить (выписываться) из больницы (из госпиталя (и т. п.))",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"たいいん"
-]
+"hasKanji": true
 },
 {
 "id": "n4-PN~#oqMNRx",
@@ -17620,15 +17590,13 @@
 "世話"
 ],
 "readings": [
+"せわ",
 "せわする"
 ],
 "meaningEn": "looking after; to look after",
-"meaningRu": "",
+"meaningRu": "услуга, помощь; забота (о ком-л.); оказывать услугу, помогать; заботиться (о ком-л.)",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"せわ"
-]
+"hasKanji": true
 },
 {
 "id": "n4-hCRlD3m.g(",
@@ -17815,9 +17783,11 @@
 "forms": [
 "かまう"
 ],
-"readings": [],
+"readings": [
+"かまう"
+],
 "meaningEn": "to mind, to care about, to be concerned about",
-"meaningRu": "",
+"meaningRu": "заботиться, беспокоиться (о чём-л.); заботиться (о ком-л.), оказывать внимание (кому-л.); вмешиваться (во что-л.); иметь дело (с кем-чем-л.)",
 "level": "N4",
 "hasKanji": false
 },
@@ -17870,15 +17840,13 @@
 "出発"
 ],
 "readings": [
+"しゅっぱつ",
 "しゅっぱつする"
 ],
 "meaningEn": "departure",
-"meaningRu": "",
+"meaningRu": "отправление, выход, отход (поезда); отлёт, вылет (самолёта); отъезд, выезд; отправляться, выходить, отходить",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"しゅっぱつ"
-]
+"hasKanji": true
 },
 {
 "id": "n4-udBE2Kt)`=",
@@ -17886,15 +17854,13 @@
 "拝見"
 ],
 "readings": [
+"はいけん",
 "はいけんする"
 ],
 "meaningEn": "(humble) (polite) seeing, look at",
-"meaningRu": "",
+"meaningRu": "(вежл.) смотреть; видеть",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"はいけん"
-]
+"hasKanji": true
 },
 {
 "id": "n4-G?t1hbgS`?",
@@ -18437,15 +18403,13 @@
 "経験"
 ],
 "readings": [
+"けいけん",
 "けいけんする"
 ],
 "meaningEn": "experience",
-"meaningRu": "",
+"meaningRu": "опыт (жизненный), практика; (филос.) эмпирия; испытать, знать по опыту (на практике); опытный, с опытом",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"けいけん"
-]
+"hasKanji": true
 },
 {
 "id": "n4-vi?&`a{.eH",
@@ -18780,15 +18744,13 @@
 "入院"
 ],
 "readings": [
+"にゅういん",
 "にゅういんする"
 ],
 "meaningEn": "hospitalization",
-"meaningRu": "",
+"meaningRu": "поступление в больницу, госпитализация; ложиться в больницу; поступать в госпиталь, быть госпитализированным; (буд.) поступление в храм (на постоянную службу, о монахе)",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"にゅういん"
-]
+"hasKanji": true
 },
 {
 "id": "n4-Fu#~2.ajY<",
@@ -18880,15 +18842,13 @@
 "相談"
 ],
 "readings": [
+"そうだん",
 "そうだんする"
 ],
 "meaningEn": "consultation",
-"meaningRu": "",
+"meaningRu": "беседа, совещание; совет, консультация; обсуждать, совещаться; советоваться, консультироваться",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"そうだん"
-]
+"hasKanji": true
 },
 {
 "id": "n4-NoACr|m()D",
@@ -18961,15 +18921,13 @@
 "食事"
 ],
 "readings": [
+"しょくじ",
 "しょくじする"
 ],
 "meaningEn": "meal",
-"meaningRu": "",
+"meaningRu": "принятие пищи, еда; есть; питаться; еда, пища",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"しょくじ"
-]
+"hasKanji": true
 },
 {
 "id": "n4-y:GH2MLVp!",
@@ -19091,15 +19049,13 @@
 "生活"
 ],
 "readings": [
+"せいかつ",
 "せいかつする"
 ],
 "meaningEn": "living, life; to live",
-"meaningRu": "",
+"meaningRu": "жизнь, существование; быт; жить, существовать",
 "level": "N4",
-"hasKanji": true,
-"altReadings": [
-"せいかつ"
-]
+"hasKanji": true
 },
 {
 "id": "n4-IpR-(E.>}{",
@@ -19221,14 +19177,14 @@
 "輸出"
 ],
 "readings": [
+"ゆしゅつ",
 "ゆしゅつする"
 ],
 "meaningEn": "export",
-"meaningRu": "",
+"meaningRu": "вывоз, экспорт; вывозить, экспортировать",
 "level": "N4",
 "hasKanji": true,
 "altReadings": [
-"ゆしゅつ",
 "しゅしゅつ"
 ]
 },
