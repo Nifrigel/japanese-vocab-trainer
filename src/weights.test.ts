@@ -74,10 +74,14 @@ describe('выборка теста', () => {
     // 100 тестов по 20 вопросов при равных весах покрывают почти все 563 слова
     expect(seen.size).toBeGreaterThan(540);
   });
-  it('по умолчанию ошибка не повторяется в том же тесте, потолок веса 10', () => {
+  it('по умолчанию ошибка не повторяется в том же тесте, потолок веса 64 = 4³', () => {
     expect(DEFAULT_SETTINGS.retryInTest).toBe(false);
     let ws = nextWeight(undefined, 1, s, at);
     ws = nextWeight(ws, 1, s, at);
-    expect(ws.w).toBe(10);
+    expect(ws.w).toBe(16);
+    ws = nextWeight(ws, 1, s, at);
+    expect(ws.w).toBe(64);
+    ws = nextWeight(ws, 1, s, at);
+    expect(ws.w).toBe(64);
   });
 });

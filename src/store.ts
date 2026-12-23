@@ -40,9 +40,12 @@ function migrate(d: AppData, fromVersion: number | undefined): boolean {
     d.settings.algorithm = 'weights';
   }
   if (from < 3) {
-    // Версия 3: потолок веса 10 вместо 50 и без повтора ошибки в том же тесте.
-    d.settings.maxWeight = DEFAULT_SETTINGS.maxWeight;
+    // Версия 3: без принудительного повтора ошибки в том же тесте.
     d.settings.retryInTest = DEFAULT_SETTINGS.retryInTest;
+  }
+  if (from < 4) {
+    // Версия 4: потолок веса 64 = 4³, три ошибки подряд.
+    d.settings.maxWeight = DEFAULT_SETTINGS.maxWeight;
   }
   rebuildWeightsFromLog(d);
   d.settings.version = SETTINGS_VERSION;

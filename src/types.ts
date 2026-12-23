@@ -87,7 +87,7 @@ export interface Settings {
   newOrder: 'list' | 'random';
 }
 
-export const SETTINGS_VERSION = 3;
+export const SETTINGS_VERSION = 4;
 
 export const DEFAULT_SETTINGS: Settings = {
   version: SETTINGS_VERSION,
@@ -96,7 +96,7 @@ export const DEFAULT_SETTINGS: Settings = {
   correctFactor: 0.4,
   wrongFactor: 4,
   minWeight: 0.02,
-  maxWeight: 10,
+  maxWeight: 64,
   retryInTest: false,
   newPerDay: 10,
   retention: 0.9,
